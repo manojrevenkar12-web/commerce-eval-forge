@@ -1,0 +1,38 @@
+# The evaluation platform's settings. Decision thresholds live here, not in code.
+k: 10                      # top-k for next-order tasks
+bootstrap: 600
+alpha: 0.10               # two-sided; a gain must clear the 5% one-sided bound
+
+irt:
+  steps: 400
+  lr: 0.05
+  prior: 0.01
+  saturated: 0.95          # pool pass rate at or above: saturated
+  out_of_reach: 0.02       # pool pass rate at or below: out of reach
+  min_discrimination: 0.35
+  theta_window: [-0.5, 1.5]  # abilities around production the suite must separate
+  cases: 100000           # keep every case that is informative; the 2PL weights them by discrimination
+
+agent:
+  tau: 0.5                 # sampling temperature of the agent's choice
+  margin: 0.03             # largest tolerated fall in agent success (guard)
+
+judge:
+  margin: 0.03             # largest tolerated fall in judged message quality (guard)
+  raw: {claim_weight: 0.6, length_weight: 1.4, quality_weight: 0.6, bias: -2.2, noise: 0.5}
+  calibrated: {verified_weight: 2.6, quality_weight: 1.4, bias: -2.0, noise: 0.45}
+
+slices:
+  margin: 0.03             # a city whose discovery pass rate falls by more than this blocks...
+  alpha: 0.20              # ...when the fall is clear at this level (cities are small; a missed regression costs more)
+
+contamination:
+  gap_margin: 0.03         # protected-minus-fresh gap beyond production's that flags memorisation
+
+leaderboard:
+  # a typical single-number leaderboard: mean of all-order recall, one agent trial and the raw judge
+  metrics: [recall_all, agent_single, judge_raw]
+
+mirror:
+  share: 0.25              # of discovery cases published as a public mirror set
+  history_orders: 8        # orders of history kept per case in the mirror (older ones dropped)

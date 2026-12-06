@@ -1,0 +1,107 @@
+# Pre-registered claims, written after the development run and before the held-out run.
+# Each reads a number from the report by dotted path; "ratio_to" divides it by another number first.
+# Thresholds come from development quarters 1-5 and are not changed after `forge heldout --confirm`.
+checks:
+  - id: right_calls
+    owner: platform
+    claim: The platform makes at least 85% of ship/block calls right, judged against the true effect on users
+    metric: designs.platform.accuracy.mean
+    op: ge
+    value: 0.85
+  - id: beats_leaderboard
+    owner: platform
+    claim: It makes more right calls than a single-number leaderboard
+    metric: designs.platform.accuracy.mean
+    op: gt
+    compare: designs.leaderboard.accuracy.mean
+  - id: far_fewer_regressions
+    owner: platform
+    claim: It ships at most a third of the regressions the leaderboard ships
+    metric: designs.platform.wrong_ships.mean
+    ratio_to: designs.leaderboard.wrong_ships.mean
+    op: le
+    value: 0.34
+  - id: little_conversion_shipped_away
+    owner: platform
+    claim: Shipped regressions cost at most 0.5pp of homepage conversion a quarter, summed
+    metric: designs.platform.conversion_lost.mean
+    op: le
+    value: 0.5
+  - id: exact_leak_caught
+    owner: contamination
+    claim: A candidate trained on the test answers is caught in every quarter
+    metric: contamination.leaked_200.manifest
+    op: ge
+    value: 5
+  - id: near_duplicate_leak_caught
+    owner: contamination
+    claim: "Held-out only: a leak through pseudonymised near-copies, invisible to the manifest, is caught by behaviour in at least 4 of 5 quarters"
+    metric: contamination.near_dup_200.behaviour
+    op: ge
+    value: 4
+  - id: few_false_contamination_flags
+    owner: contamination
+    claim: At most one clean candidate in all quarters is wrongly flagged as contaminated
+    metric: contamination._false_flags
+    op: le
+    value: 1
+  - id: discovery_predicts_online
+    owner: metrics
+    claim: Discovery gains rank candidates by their true online change with a correlation of at least 0.6
+    metric: agreement.discovery_all
+    op: ge
+    value: 0.6
+  - id: discovery_beats_old_metric
+    owner: metrics
+    claim: Discovery predicts online better than all-order recall, the old metric
+    metric: agreement.discovery_all
+    op: gt
+    compare: agreement.recall_all
+  - id: offline_beats_small_ab
+    owner: metrics
+    claim: Discovery predicts the true online change better than a 600-user-per-arm A/B test
+    metric: agreement.discovery_all
+    op: gt
+    compare: agreement.observed_ab
+  - id: irt_weighting_is_worse
+    owner: metrics
+    claim: Scoring by IRT ability calibrated on yesterday's pool makes fewer right calls than discovery (why it is not the primary)
+    metric: designs.platform_irt_weighted.accuracy.mean
+    op: lt
+    compare: designs.platform.accuracy.mean
+  - id: mirror_ranks_like_private
+    owner: metrics
+    claim: The public mirror set ranks candidates like the private suite (correlation at least 0.5)
+    metric: agreement.mirror_vs_private.mean
+    op: ge
+    value: 0.5
+  - id: calibrated_judge_agrees_better
+    owner: graders
+    claim: The calibrated judge agrees with expert labels better than the raw judge (AUROC)
+    metric: judge.calibrated.auroc.mean
+    op: gt
+    compare: judge.raw.auroc.mean
+  - id: calibrated_judge_ignores_padding
+    owner: graders
+    claim: Padding a correct answer moves the calibrated judge by at most 2 points
+    metric: judge.probes.calibrated.padding_gain.mean
+    op: le
+    value: 0.02
+  - id: raw_judge_ships_overclaiming
+    owner: graders
+    claim: With the raw judge, the platform ships more regressions (it cannot see unverified claims)
+    metric: designs.platform_raw_judge.wrong_ships.mean
+    op: gt
+    compare: designs.platform.wrong_ships.mean
+  - id: slices_catch_city_regressions
+    owner: platform
+    claim: Without city slices, the platform ships more regressions
+    metric: designs.platform_no_slices.wrong_ships.mean
+    op: gt
+    compare: designs.platform.wrong_ships.mean
+  - id: contamination_check_pays
+    owner: contamination
+    claim: Without contamination checks, the platform ships more regressions
+    metric: designs.platform_no_contamination.wrong_ships.mean
+    op: gt
+    compare: designs.platform.wrong_ships.mean

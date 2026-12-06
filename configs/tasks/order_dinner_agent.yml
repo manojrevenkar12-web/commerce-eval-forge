@@ -1,0 +1,13 @@
+id: order_dinner_agent
+version: 2
+owner: agents
+kind: agent
+description: Order dinner for a user within a cuisine, budget and minimum rating, using search, view and order tools.
+dataset: {source: agent_tasks, filter: solvable}
+grader: {type: outcome, success: "constraints met and a good choice for the user (true utility above the 60th percentile of eligible places)"}
+provenance: {source: generated from the marketplace catalogue, company: food-delivery portfolio company}
+permitted_use: [model_eval, release_gate, public_mirror]
+privacy: {user_ids: pseudonymised}
+protected: false
+changelog:
+  - "v2: unsolvable tasks quarantined by a solvability check on the environment state"

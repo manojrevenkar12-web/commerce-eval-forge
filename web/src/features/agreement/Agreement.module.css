@@ -1,0 +1,19 @@
+.wrap { background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); padding: var(--s5); display: grid; gap: var(--s4); }
+.tabs { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.tabs button { border: 1px solid var(--rule); background: transparent; color: var(--ink-soft); padding: 5px 13px; border-radius: var(--radius-chip); cursor: pointer; font-size: var(--step--1); }
+.tabs .on { background: var(--ink); color: var(--card); border-color: var(--ink); }
+.body { display: grid; grid-template-columns: minmax(0, 3fr) minmax(220px, 1fr); gap: var(--s5); align-items: center; }
+.svg { width: 100%; height: auto; }
+.agree { fill: #eceef6; }
+.axis { stroke: #b7bbca; stroke-width: 1; }
+.dot { fill: var(--right); fill-opacity: 0.75; stroke: var(--card); stroke-width: 1.5; }
+.dot[data-truth="block"] { fill: var(--shipped-bad); }
+.dot[data-truth="neutral"] { fill: var(--other); }
+.lab { font-size: 12px; fill: var(--ink-faint); }
+.stats { margin: 0; display: grid; gap: var(--s3); }
+.stats div { display: grid; gap: 2px; border-bottom: 1px solid var(--rule); padding-bottom: var(--s2); }
+.stats div:last-child { border-bottom: 0; }
+.stats dt { font-size: 0.82rem; color: var(--ink-faint); }
+.stats dd { margin: 0; font-size: var(--step-2); font-weight: 750; }
+.note { font-size: 0.8rem; color: var(--ink-faint); }
+@media (max-width: 760px) { .body { grid-template-columns: 1fr; } }

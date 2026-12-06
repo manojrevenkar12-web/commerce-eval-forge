@@ -1,0 +1,14 @@
+id: discovery_next_order
+version: 3
+owner: evals
+kind: next_order
+description: The next order is a restaurant the user has never ordered from; does it appear in the model's top 10?
+dataset: {source: protected, filter: discovery, calibrated: true}
+grader: {type: programmatic, metric: hit_at_k}
+provenance: {source: marketplace orders after the training cut-off, company: food-delivery portfolio company}
+permitted_use: [model_eval, release_gate, public_mirror]
+privacy: {user_ids: pseudonymised, mirror_history_orders: 8}
+protected: true
+changelog:
+  - "v2: dropped orders that repeat a past restaurant (they reward predicting habits, not discovery)"
+  - "v3: cases chosen by IRT on the calibration pool; saturated and out-of-reach cases retired"

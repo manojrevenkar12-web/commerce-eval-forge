@@ -1,0 +1,38 @@
+/* commerce-eval-forge console tokens. Cool instrument-panel grey and deep ink; one colour per outcome of a release
+   decision (validated with the dataviz palette checker, light mode: right call #2F5FD0, regression shipped #C8372D,
+   win blocked #D7A300 with visible labels; neutral is a hatched grey, not a series colour). */
+:root {
+  --paper: #f4f4f7;
+  --card: #fcfcfd;
+  --ink: #15172a;
+  --ink-soft: #424760;
+  --ink-faint: #676c84;
+  --rule: #dcdde6;
+  --focus: #2f5fd0;
+
+  --right: #2f5fd0;
+  --shipped-bad: #c8372d;
+  --blocked-good: #d7a300;
+  --neutral: #c9ccd6;
+  --other: #9599aa;
+  --pass: #1d6b4f;
+  --fail: #a92c23;
+
+  --type: "Schibsted Grotesk Variable", "Schibsted Grotesk", system-ui, sans-serif;
+
+  --step--1: 0.875rem; --step-0: 1.0625rem; --step-1: 1.3rem; --step-2: 1.7rem; --step-3: 2.3rem;
+  --step-4: clamp(2.4rem, 5vw, 4.3rem);
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px;
+  --radius: 6px; --radius-chip: 999px; --measure: 66ch;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); }
+body { margin: 0; font-family: var(--type); font-size: var(--step-0); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { line-height: 1.04; margin: 0; font-weight: 750; letter-spacing: -0.02em; }
+p { margin: 0; }
+button { font: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.num { font-variant-numeric: lining-nums; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

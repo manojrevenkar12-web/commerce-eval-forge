@@ -1,0 +1,13 @@
+id: city_slices
+version: 1
+owner: evals
+kind: next_order
+description: Discovery pass rate per city; a significant fall in any city blocks a release.
+dataset: {source: protected, filter: discovery, slice: city}
+grader: {type: programmatic, metric: hit_at_k}
+provenance: {source: marketplace orders after the training cut-off, company: food-delivery portfolio company}
+permitted_use: [model_eval, release_gate]
+privacy: {user_ids: pseudonymised}
+protected: true
+changelog:
+  - "v1: four cities"

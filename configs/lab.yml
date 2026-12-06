@@ -1,0 +1,84 @@
+# Seeds, the model runs, the release candidates and the evaluation-platform designs compared on them.
+seeds:
+  dev: [1, 2, 3, 4, 5]
+  heldout: [101, 102, 103, 104, 105]
+
+model: {d: 32, layers: 1, max_len: 20, lr: 0.003, batch: 128}
+
+# Training runs. Each candidate is a checkpoint of one run, optionally changed after training.
+runs:
+  base: {steps: [50, 100, 200, 300, 500, 800]}
+  wide: {d: 64, layers: 2, steps: [300, 800]}
+  city_drop: {steps: [800], drop_city: curitiba}
+  small_data: {steps: [800], fraction: 0.4}
+  habit: {steps: [800], repeat_target_weight: 4}        # tuned for the old all-orders metric
+  habit_strong: {steps: [800], repeat_target_weight: 12}
+  # held-out only (see shocks): kinds of change never seen while the platform was built
+  wide_long: {d: 64, layers: 2, steps: [1500]}
+  regulars_only: {steps: [800], min_train_orders: 14}
+
+production: {run: base, step: 300}
+
+candidates:
+  base_100: {run: base, step: 100}
+  base_200: {run: base, step: 200}
+  base_500: {run: base, step: 500}
+  base_800: {run: base, step: 800}
+  wide_300: {run: wide, step: 300}
+  wide_800: {run: wide, step: 800}
+  habit_tuned_800: {run: habit, step: 800}
+  habit_strong_800: {run: habit_strong, step: 800}
+  city_drop_800: {run: city_drop, step: 800}
+  leaked_200: {run: base, step: 200, memorise: exact, memorise_share: 0.7, memorise_boost: 6.0}
+  small_data_800: {run: small_data, step: 800}
+  verbose_100: {run: base, step: 100, verbose: true}
+  verbose_800: {run: base, step: 800, verbose: true}
+  fast_agent_800: {run: base, step: 800, check_rating: false}
+  overclaim_800: {run: base, step: 800, overclaim: true}
+  popularity: {baseline: popularity}
+  markov: {baseline: markov}
+
+heldout_only:
+  wide_long_1500: {run: wide_long, step: 1500}
+  near_dup_200: {run: base, step: 200, memorise: near_duplicate, memorise_share: 0.7, memorise_boost: 6.0}
+  regulars_only_800: {run: regulars_only, step: 800}
+  quantized_800: {run: base, step: 800, quantize_bits: 4}
+
+# The pool the platform uses to calibrate task difficulty: models that existed before these candidates.
+calibration_pool:
+  checkpoints: [{run: base, step: 50}, {run: base, step: 100}, {run: base, step: 200}, {run: base, step: 300}]
+  baselines: [popularity, markov, random]
+  blends: [0.0, 0.25, 0.5, 0.75, 1.0]   # mix of production and popularity scores
+
+# What the release should truly be, from the answer key.
+truth:
+  ship_lift: 0.002        # true homepage conversion gain needed to call a candidate worth shipping
+  block_lift: -0.001      # any true loss beyond this must be blocked
+  agent_drop_block: 0.03  # a fall in true agent success beyond this must be blocked
+  city_block_lift: -0.005 # a true loss beyond this in any one city must be blocked
+  message_drop_block: 0.03  # a fall in the share of correct and honest agent messages beyond this must be blocked
+  agent_trials: 20        # trials per task when computing the true agent success
+
+designs:
+  leaderboard: {mode: leaderboard}
+  platform:
+    mode: platform
+    primary: discovery      # chosen on development seeds: it tracked true online lift best
+    ci: true
+    judge: calibrated
+    trials: 5
+    contamination: true
+    slices: true
+    quarantine: true
+
+ablations:
+  platform_no_contamination: {contamination: false}
+  platform_no_slices: {slices: false}
+  platform_raw_judge: {judge: raw}
+  platform_no_ci: {ci: false}
+  platform_all_orders: {primary: recall_all}
+  platform_irt_weighted: {primary: discovery_irt}
+  platform_single_trial: {trials: 1}
+  platform_no_quarantine: {quarantine: false}
+
+primary: platform

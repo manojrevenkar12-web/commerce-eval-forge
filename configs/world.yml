@@ -1,0 +1,32 @@
+# The simulated marketplace: users ordering from restaurants in four cities. Its generator is the answer key:
+# every next order has a known probability, so every model can be scored against the truth.
+users: 1600
+cities:
+  sao_paulo: 0.40
+  rio: 0.30
+  curitiba: 0.15
+  recife: 0.15
+items_per_city: 60
+cuisines: [burger, pizza, japanese, brazilian, healthy, italian, arabic, dessert, chinese, acai]
+dim: 8
+taste_weight: 2.4        # how much the user-item match matters against popularity
+popularity_sigma: 0.6    # spread of item popularity (long tail)
+price_log_mean: 3.4      # BRL, lognormal
+price_log_sigma: 0.35
+rating: [3.4, 4.9]
+orders:
+  train: 20              # Poisson mean per user, before the cut-off
+  test: 3                # orders after the cut-off: the offline test cases
+  live: 4                # orders in the live period (A/B)
+habit_p: [3, 4]          # Beta(a, b) per user: share of orders that repeat a past order
+habit_decay: 0.7         # recency weight of past orders when repeating
+fatigue: 2.5             # utility penalty on places already ordered from, when exploring for something new
+outside_utility: 1.2     # the user's best option outside the homepage slate
+slate: 6                 # restaurants shown on the homepage
+ab_users_per_arm: 600    # users per arm in an online experiment a portfolio team can afford
+agent_tasks: 400         # "order me dinner" tasks per quarter
+broken_task_share: 0.04  # tasks whose constraints no restaurant can meet (a task-generator bug)
+tool_error_p: 0.05       # a tool call fails and must be retried
+good_choice_quantile: 0.6
+judge_labels: 160        # expert-labelled agent messages per quarter
+expert_flip_p: 0.05      # expert label noise
