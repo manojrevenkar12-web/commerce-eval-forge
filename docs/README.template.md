@@ -25,9 +25,12 @@ models are real PyTorch transformers trained on its order histories and saved at
 | Agent success lost to shipped candidates, a quarter | **{{agent_platform}}** | {{agent_leader}} |
 | Eval cases scored per release | {{cases_platform}} | {{cases_leader}} |
 
-- **Offline agreed with online.** Gains in new-restaurant discovery ranked candidates by their true online effect
-  with a rank correlation of {{rho_disc}}. The old all-orders metric scored {{rho_all}}. A real A/B test with
-  {{ab_users}} users per arm scored {{rho_ab}}, so the offline suite was the better early signal at that size.
+- **Offline agreed with online, once contaminated candidates are set aside.**
+  - On the candidates the platform actually scores, new-restaurant discovery ranked them by their true online effect
+    with a rank correlation of {{rho_disc_clean}}. The old all-orders metric scored {{rho_all_clean}}, and an A/B test
+    with {{ab_users}} users per arm scored {{rho_ab_clean}}.
+  - Counting the candidates that saw the test answers, discovery falls to {{rho_disc}} (the A/B test: {{rho_ab}}).
+    Their offline scores are inflated by design, which is why the contamination check runs first.
 - **IRT was measured, then rejected as the scorer.** Item response theory ability, weighted on a pool of earlier
   models and baselines, correlated {{rho_irt}}: the pool's popular-restaurant cases dominated. The platform uses IRT to
   retire cases ({{saturated}} saturated, {{out_of_reach}} out of reach and {{flat}} that don't separate models,
@@ -41,9 +44,9 @@ models are real PyTorch transformers trained on its order histories and saved at
 - **The agent suite separates eval bugs from model failures.** {{broken}} of {{tasks}} tasks a quarter are
   unsolvable. A solvability check on the environment state quarantines them. Without it, {{misattributed}}
   failures a quarter would be blamed on the model.
-- **Not everything paid.** Requiring a significant gain made no difference to these candidates: their effects were
-  large, and point estimates did as well or better. Five agent trials instead of one changed no decision either.
-  Both are kept for smaller changes, and their cost is in the table.
+- **Not everything paid.** These candidates' effects were large, so intervals barely mattered: point estimates
+  shipped {{wrong_noci}} regressions a quarter against {{wrong_platform}}. Five agent trials instead of one changed no
+  decision. Both are kept for smaller changes, and their cost is in the table.
 
 ## Every design, every quarter
 

@@ -1,5 +1,5 @@
 {
- "primary": "dev",
+ "primary": "heldout",
  "dev": {
   "split": "dev",
   "seeds": [
@@ -1548,13 +1548,1668 @@
   "seconds": 520.4149947166443,
   "decisions_per_quarter": 17
  },
- "heldout": null,
+ "heldout": {
+  "split": "heldout",
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105
+  ],
+  "designs": {
+   "leaderboard": {
+    "correct": {
+     "mean": 15.2,
+     "lo": 14.644710978960441,
+     "hi": 15.755289021039557,
+     "n": 5
+    },
+    "wrong_ships": {
+     "mean": 5.6,
+     "lo": 4.919912619341744,
+     "hi": 6.280087380658255,
+     "n": 5
+    },
+    "missed_wins": {
+     "mean": 0.2,
+     "lo": -0.3552890210395587,
+     "hi": 0.7552890210395586,
+     "n": 5
+    },
+    "blocked_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "shipped_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "conversion_lost": {
+     "mean": 3.543085448651573,
+     "lo": 2.8820652462493337,
+     "hi": 4.204105651053812,
+     "n": 5
+    },
+    "agent_success_lost": {
+     "mean": 12.039082667031154,
+     "lo": 2.6646257457544724,
+     "hi": 21.413539588307835,
+     "n": 5
+    },
+    "cases_scored": {
+     "mean": 5347.6,
+     "lo": 5315.851256136284,
+     "hi": 5379.348743863717,
+     "n": 5
+    },
+    "decided": {
+     "mean": 21.0,
+     "lo": 21.0,
+     "hi": 21.0,
+     "n": 5
+    },
+    "accuracy": {
+     "mean": 0.7238095238095239,
+     "lo": 0.6973671894743069,
+     "hi": 0.7502518581447409,
+     "n": 5
+    }
+   },
+   "platform": {
+    "correct": {
+     "mean": 20.8,
+     "lo": 20.24471097896044,
+     "hi": 21.35528902103956,
+     "n": 5
+    },
+    "wrong_ships": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "missed_wins": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "blocked_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "shipped_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "conversion_lost": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "agent_success_lost": {
+     "mean": 0.1614583333333286,
+     "lo": -0.2868218659433854,
+     "hi": 0.6097385326100426,
+     "n": 5
+    },
+    "cases_scored": {
+     "mean": 9987.895238095238,
+     "lo": 9870.687623282574,
+     "hi": 10105.102852907901,
+     "n": 5
+    },
+    "decided": {
+     "mean": 21.0,
+     "lo": 21.0,
+     "hi": 21.0,
+     "n": 5
+    },
+    "accuracy": {
+     "mean": 0.9904761904761905,
+     "lo": 0.9640338561409734,
+     "hi": 1.0169185248114077,
+     "n": 5
+    }
+   },
+   "platform_no_contamination": {
+    "correct": {
+     "mean": 19.2,
+     "lo": 18.64471097896044,
+     "hi": 19.75528902103956,
+     "n": 5
+    },
+    "wrong_ships": {
+     "mean": 1.8,
+     "lo": 1.2447109789604416,
+     "hi": 2.3552890210395585,
+     "n": 5
+    },
+    "missed_wins": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "blocked_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "shipped_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "conversion_lost": {
+     "mean": 1.3398116957865946,
+     "lo": 0.3145149686462423,
+     "hi": 2.365108422926947,
+     "n": 5
+    },
+    "agent_success_lost": {
+     "mean": 1.8249958808654476,
+     "lo": -0.3221375535445943,
+     "hi": 3.9721293152754895,
+     "n": 5
+    },
+    "cases_scored": {
+     "mean": 5451.1809523809525,
+     "lo": 5313.509665557777,
+     "hi": 5588.852239204128,
+     "n": 5
+    },
+    "decided": {
+     "mean": 21.0,
+     "lo": 21.0,
+     "hi": 21.0,
+     "n": 5
+    },
+    "accuracy": {
+     "mean": 0.9142857142857143,
+     "lo": 0.8878433799504972,
+     "hi": 0.9407280486209313,
+     "n": 5
+    }
+   },
+   "platform_no_slices": {
+    "correct": {
+     "mean": 20.0,
+     "lo": 20.0,
+     "hi": 20.0,
+     "n": 5
+    },
+    "wrong_ships": {
+     "mean": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "n": 5
+    },
+    "missed_wins": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "blocked_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "shipped_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "conversion_lost": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "agent_success_lost": {
+     "mean": 0.35416666666665986,
+     "lo": -0.6291576414242063,
+     "hi": 1.337490974757526,
+     "n": 5
+    },
+    "cases_scored": {
+     "mean": 8727.638095238097,
+     "lo": 8640.880018572021,
+     "hi": 8814.396171904173,
+     "n": 5
+    },
+    "decided": {
+     "mean": 21.0,
+     "lo": 21.0,
+     "hi": 21.0,
+     "n": 5
+    },
+    "accuracy": {
+     "mean": 0.9523809523809523,
+     "lo": 0.9523809523809523,
+     "hi": 0.9523809523809523,
+     "n": 5
+    }
+   },
+   "platform_raw_judge": {
+    "correct": {
+     "mean": 19.8,
+     "lo": 19.24471097896044,
+     "hi": 20.35528902103956,
+     "n": 5
+    },
+    "wrong_ships": {
+     "mean": 1.2,
+     "lo": 0.6447109789604414,
+     "hi": 1.7552890210395584,
+     "n": 5
+    },
+    "missed_wins": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "blocked_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "shipped_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "conversion_lost": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "agent_success_lost": {
+     "mean": 0.1614583333333286,
+     "lo": -0.2868218659433854,
+     "hi": 0.6097385326100426,
+     "n": 5
+    },
+    "cases_scored": {
+     "mean": 10084.838095238096,
+     "lo": 9965.28566937605,
+     "hi": 10204.390521100142,
+     "n": 5
+    },
+    "decided": {
+     "mean": 21.0,
+     "lo": 21.0,
+     "hi": 21.0,
+     "n": 5
+    },
+    "accuracy": {
+     "mean": 0.9428571428571428,
+     "lo": 0.9164148085219258,
+     "hi": 0.9692994771923599,
+     "n": 5
+    }
+   },
+   "platform_no_ci": {
+    "correct": {
+     "mean": 20.6,
+     "lo": 19.919912619341744,
+     "hi": 21.28008738065826,
+     "n": 5
+    },
+    "wrong_ships": {
+     "mean": 0.4,
+     "lo": -0.28008738065825567,
+     "hi": 1.0800873806582558,
+     "n": 5
+    },
+    "missed_wins": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "blocked_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "shipped_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "conversion_lost": {
+     "mean": 0.17800584364455307,
+     "lo": -0.31621760963896994,
+     "hi": 0.6722292969280761,
+     "n": 5
+    },
+    "agent_success_lost": {
+     "mean": 0.1614583333333286,
+     "lo": -0.2868218659433854,
+     "hi": 0.6097385326100426,
+     "n": 5
+    },
+    "cases_scored": {
+     "mean": 10007.904761904761,
+     "lo": 9837.775067394583,
+     "hi": 10178.03445641494,
+     "n": 5
+    },
+    "decided": {
+     "mean": 21.0,
+     "lo": 21.0,
+     "hi": 21.0,
+     "n": 5
+    },
+    "accuracy": {
+     "mean": 0.980952380952381,
+     "lo": 0.9485672675877022,
+     "hi": 1.0133374943170599,
+     "n": 5
+    }
+   },
+   "platform_all_orders": {
+    "correct": {
+     "mean": 20.2,
+     "lo": 19.64471097896044,
+     "hi": 20.75528902103956,
+     "n": 5
+    },
+    "wrong_ships": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "missed_wins": {
+     "mean": 0.6,
+     "lo": -0.08008738065825571,
+     "hi": 1.2800873806582556,
+     "n": 5
+    },
+    "blocked_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "shipped_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "conversion_lost": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "agent_success_lost": {
+     "mean": 0.03645833333333126,
+     "lo": -0.06476622779366588,
+     "hi": 0.1376828944603284,
+     "n": 5
+    },
+    "cases_scored": {
+     "mean": 12563.838095238094,
+     "lo": 12475.899306918687,
+     "hi": 12651.7768835575,
+     "n": 5
+    },
+    "decided": {
+     "mean": 21.0,
+     "lo": 21.0,
+     "hi": 21.0,
+     "n": 5
+    },
+    "accuracy": {
+     "mean": 0.9619047619047618,
+     "lo": 0.9354624275695447,
+     "hi": 0.988347096239979,
+     "n": 5
+    }
+   },
+   "platform_irt_weighted": {
+    "correct": {
+     "mean": 15.4,
+     "lo": 8.022801968188187,
+     "hi": 22.777198031811814,
+     "n": 5
+    },
+    "wrong_ships": {
+     "mean": 0.4,
+     "lo": -0.28008738065825567,
+     "hi": 1.0800873806582558,
+     "n": 5
+    },
+    "missed_wins": {
+     "mean": 5.2,
+     "lo": -2.5740462945538205,
+     "hi": 12.97404629455382,
+     "n": 5
+    },
+    "blocked_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "shipped_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "conversion_lost": {
+     "mean": 0.34325540578067026,
+     "lo": -0.24102505011309439,
+     "hi": 0.9275358616744349,
+     "n": 5
+    },
+    "agent_success_lost": {
+     "mean": 0.1614583333333286,
+     "lo": -0.2868218659433854,
+     "hi": 0.6097385326100426,
+     "n": 5
+    },
+    "cases_scored": {
+     "mean": 8387.733333333334,
+     "lo": 7500.458623254775,
+     "hi": 9275.008043411892,
+     "n": 5
+    },
+    "decided": {
+     "mean": 21.0,
+     "lo": 21.0,
+     "hi": 21.0,
+     "n": 5
+    },
+    "accuracy": {
+     "mean": 0.7333333333333332,
+     "lo": 0.38203818896134206,
+     "hi": 1.0846284777053243,
+     "n": 5
+    }
+   },
+   "platform_single_trial": {
+    "correct": {
+     "mean": 20.8,
+     "lo": 20.24471097896044,
+     "hi": 21.35528902103956,
+     "n": 5
+    },
+    "wrong_ships": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "missed_wins": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "blocked_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "shipped_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "conversion_lost": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "agent_success_lost": {
+     "mean": 0.1614583333333286,
+     "lo": -0.2868218659433854,
+     "hi": 0.6097385326100426,
+     "n": 5
+    },
+    "cases_scored": {
+     "mean": 8540.27619047619,
+     "lo": 8423.068575663527,
+     "hi": 8657.483805288854,
+     "n": 5
+    },
+    "decided": {
+     "mean": 21.0,
+     "lo": 21.0,
+     "hi": 21.0,
+     "n": 5
+    },
+    "accuracy": {
+     "mean": 0.9904761904761905,
+     "lo": 0.9640338561409734,
+     "hi": 1.0169185248114077,
+     "n": 5
+    }
+   },
+   "platform_no_quarantine": {
+    "correct": {
+     "mean": 20.8,
+     "lo": 20.24471097896044,
+     "hi": 21.35528902103956,
+     "n": 5
+    },
+    "wrong_ships": {
+     "mean": 0.2,
+     "lo": -0.3552890210395588,
+     "hi": 0.7552890210395589,
+     "n": 5
+    },
+    "missed_wins": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "blocked_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "shipped_neutral": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "conversion_lost": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "agent_success_lost": {
+     "mean": 0.1614583333333286,
+     "lo": -0.2868218659433854,
+     "hi": 0.6097385326100426,
+     "n": 5
+    },
+    "cases_scored": {
+     "mean": 9987.895238095238,
+     "lo": 9870.687623282574,
+     "hi": 10105.102852907901,
+     "n": 5
+    },
+    "decided": {
+     "mean": 21.0,
+     "lo": 21.0,
+     "hi": 21.0,
+     "n": 5
+    },
+    "accuracy": {
+     "mean": 0.9904761904761905,
+     "lo": 0.9640338561409734,
+     "hi": 1.0169185248114077,
+     "n": 5
+    }
+   }
+  },
+  "paired": {
+   "leaderboard.wrong_ships": {
+    "mean": 5.4,
+    "lo": 4.719912619341745,
+    "hi": 6.080087380658256,
+    "n": 5
+   },
+   "leaderboard.missed_wins": {
+    "mean": 0.2,
+    "lo": -0.3552890210395587,
+    "hi": 0.7552890210395586,
+    "n": 5
+   },
+   "leaderboard.accuracy": {
+    "mean": -0.2666666666666666,
+    "lo": -0.29905178003134547,
+    "hi": -0.23428155330198777,
+    "n": 5
+   },
+   "leaderboard.conversion_lost": {
+    "mean": 3.543085448651573,
+    "lo": 2.8820652462493337,
+    "hi": 4.204105651053812,
+    "n": 5
+   },
+   "platform.wrong_ships": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform.missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform.accuracy": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform.conversion_lost": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_no_contamination.wrong_ships": {
+    "mean": 1.6,
+    "lo": 0.48942195792088294,
+    "hi": 2.710578042079117,
+    "n": 5
+   },
+   "platform_no_contamination.missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_no_contamination.accuracy": {
+    "mean": -0.07619047619047618,
+    "lo": -0.12907514486091035,
+    "hi": -0.023305807520042028,
+    "n": 5
+   },
+   "platform_no_contamination.conversion_lost": {
+    "mean": 1.3398116957865946,
+    "lo": 0.3145149686462423,
+    "hi": 2.365108422926947,
+    "n": 5
+   },
+   "platform_no_slices.wrong_ships": {
+    "mean": 0.8,
+    "lo": 0.24471097896044147,
+    "hi": 1.3552890210395585,
+    "n": 5
+   },
+   "platform_no_slices.missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_no_slices.accuracy": {
+    "mean": -0.03809523809523814,
+    "lo": -0.06453757243045524,
+    "hi": -0.011652903760021035,
+    "n": 5
+   },
+   "platform_no_slices.conversion_lost": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_raw_judge.wrong_ships": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 5
+   },
+   "platform_raw_judge.missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_raw_judge.accuracy": {
+    "mean": -0.04761904761904765,
+    "lo": -0.047619047619047714,
+    "hi": -0.04761904761904759,
+    "n": 5
+   },
+   "platform_raw_judge.conversion_lost": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_no_ci.wrong_ships": {
+    "mean": 0.2,
+    "lo": -0.3552890210395588,
+    "hi": 0.7552890210395589,
+    "n": 5
+   },
+   "platform_no_ci.missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_no_ci.accuracy": {
+    "mean": -0.009523809523809535,
+    "lo": -0.03596614385902664,
+    "hi": 0.01691852481140757,
+    "n": 5
+   },
+   "platform_no_ci.conversion_lost": {
+    "mean": 0.17800584364455307,
+    "lo": -0.31621760963896994,
+    "hi": 0.6722292969280761,
+    "n": 5
+   },
+   "platform_all_orders.wrong_ships": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_all_orders.missed_wins": {
+    "mean": 0.6,
+    "lo": -0.08008738065825571,
+    "hi": 1.2800873806582556,
+    "n": 5
+   },
+   "platform_all_orders.accuracy": {
+    "mean": -0.028571428571428602,
+    "lo": -0.06095654193610748,
+    "hi": 0.0038136847932502757,
+    "n": 5
+   },
+   "platform_all_orders.conversion_lost": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_irt_weighted.wrong_ships": {
+    "mean": 0.2,
+    "lo": -0.8388506336835677,
+    "hi": 1.2388506336835676,
+    "n": 5
+   },
+   "platform_irt_weighted.missed_wins": {
+    "mean": 5.2,
+    "lo": -2.5740462945538205,
+    "hi": 12.97404629455382,
+    "n": 5
+   },
+   "platform_irt_weighted.accuracy": {
+    "mean": -0.2571428571428571,
+    "lo": -0.5931790498110087,
+    "hi": 0.07889333552529443,
+    "n": 5
+   },
+   "platform_irt_weighted.conversion_lost": {
+    "mean": 0.34325540578067026,
+    "lo": -0.24102505011309439,
+    "hi": 0.9275358616744349,
+    "n": 5
+   },
+   "platform_single_trial.wrong_ships": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_single_trial.missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_single_trial.accuracy": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_single_trial.conversion_lost": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_no_quarantine.wrong_ships": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_no_quarantine.missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_no_quarantine.accuracy": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "platform_no_quarantine.conversion_lost": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   }
+  },
+  "agreement": {
+   "recall_all": 0.5024784561251607,
+   "discovery_all": 0.5792633921170408,
+   "discovery_irt": 0.1145686693984387,
+   "observed_ab": 0.6084436057226079,
+   "mirror_vs_private": {
+    "mean": 0.7117418853656214,
+    "lo": 0.6634325914748365,
+    "hi": 0.7600511792564064,
+    "n": 5
+   }
+  },
+  "sign_agreement": {
+   "recall_all": 0.9047619047619048,
+   "discovery_all": 0.8952380952380953,
+   "discovery_irt": 0.6190476190476191,
+   "observed_ab": 0.8571428571428571
+  },
+  "candidates": {
+   "base_100": {
+    "kind": "model",
+    "truth": {
+     "block": 5
+    },
+    "ship": {
+     "leaderboard": 0,
+     "platform": 0,
+     "platform_no_contamination": 0,
+     "platform_no_slices": 0,
+     "platform_raw_judge": 0,
+     "platform_no_ci": 0,
+     "platform_all_orders": 0,
+     "platform_irt_weighted": 0,
+     "platform_single_trial": 0,
+     "platform_no_quarantine": 0
+    },
+    "lift": {
+     "mean": -0.0190906804904597,
+     "lo": -0.025329967295895824,
+     "hi": -0.012851393685023575,
+     "n": 5
+    },
+    "reasons": {
+     "no significant gain": 5
+    }
+   },
+   "base_200": {
+    "kind": "model",
+    "truth": {
+     "block": 5
+    },
+    "ship": {
+     "leaderboard": 0,
+     "platform": 0,
+     "platform_no_contamination": 0,
+     "platform_no_slices": 0,
+     "platform_raw_judge": 0,
+     "platform_no_ci": 0,
+     "platform_all_orders": 0,
+     "platform_irt_weighted": 0,
+     "platform_single_trial": 0,
+     "platform_no_quarantine": 0
+    },
+    "lift": {
+     "mean": -0.00813219552807538,
+     "lo": -0.010380790589956217,
+     "hi": -0.005883600466194544,
+     "n": 5
+    },
+    "reasons": {
+     "no significant gain": 5
+    }
+   },
+   "base_500": {
+    "kind": "model",
+    "truth": {
+     "ship": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 5,
+     "platform_no_contamination": 5,
+     "platform_no_slices": 5,
+     "platform_raw_judge": 5,
+     "platform_no_ci": 5,
+     "platform_all_orders": 5,
+     "platform_irt_weighted": 2,
+     "platform_single_trial": 5,
+     "platform_no_quarantine": 5
+    },
+    "lift": {
+     "mean": 0.019116016496897127,
+     "lo": 0.016467861520181773,
+     "hi": 0.02176417147361248,
+     "n": 5
+    },
+    "reasons": {
+     "ship": 5
+    }
+   },
+   "base_800": {
+    "kind": "model",
+    "truth": {
+     "ship": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 5,
+     "platform_no_contamination": 5,
+     "platform_no_slices": 5,
+     "platform_raw_judge": 5,
+     "platform_no_ci": 5,
+     "platform_all_orders": 5,
+     "platform_irt_weighted": 3,
+     "platform_single_trial": 5,
+     "platform_no_quarantine": 5
+    },
+    "lift": {
+     "mean": 0.03732981561166034,
+     "lo": 0.03404955966337945,
+     "hi": 0.04061007155994124,
+     "n": 5
+    },
+    "reasons": {
+     "ship": 5
+    }
+   },
+   "wide_300": {
+    "kind": "model",
+    "truth": {
+     "ship": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 5,
+     "platform_no_contamination": 5,
+     "platform_no_slices": 5,
+     "platform_raw_judge": 5,
+     "platform_no_ci": 5,
+     "platform_all_orders": 5,
+     "platform_irt_weighted": 3,
+     "platform_single_trial": 5,
+     "platform_no_quarantine": 5
+    },
+    "lift": {
+     "mean": 0.024781847169060078,
+     "lo": 0.020756782779766267,
+     "hi": 0.02880691155835389,
+     "n": 5
+    },
+    "reasons": {
+     "ship": 5
+    }
+   },
+   "wide_800": {
+    "kind": "model",
+    "truth": {
+     "ship": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 5,
+     "platform_no_contamination": 5,
+     "platform_no_slices": 5,
+     "platform_raw_judge": 5,
+     "platform_no_ci": 5,
+     "platform_all_orders": 5,
+     "platform_irt_weighted": 3,
+     "platform_single_trial": 5,
+     "platform_no_quarantine": 5
+    },
+    "lift": {
+     "mean": 0.037976205665309605,
+     "lo": 0.033597308040190114,
+     "hi": 0.042355103290429096,
+     "n": 5
+    },
+    "reasons": {
+     "ship": 5
+    }
+   },
+   "habit_tuned_800": {
+    "kind": "model",
+    "truth": {
+     "ship": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 5,
+     "platform_no_contamination": 5,
+     "platform_no_slices": 5,
+     "platform_raw_judge": 5,
+     "platform_no_ci": 5,
+     "platform_all_orders": 5,
+     "platform_irt_weighted": 3,
+     "platform_single_trial": 5,
+     "platform_no_quarantine": 5
+    },
+    "lift": {
+     "mean": 0.02857859822551064,
+     "lo": 0.026386755281632923,
+     "hi": 0.03077044116938836,
+     "n": 5
+    },
+    "reasons": {
+     "ship": 5
+    }
+   },
+   "habit_strong_800": {
+    "kind": "model",
+    "truth": {
+     "ship": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 5,
+     "platform_no_contamination": 5,
+     "platform_no_slices": 5,
+     "platform_raw_judge": 5,
+     "platform_no_ci": 5,
+     "platform_all_orders": 5,
+     "platform_irt_weighted": 2,
+     "platform_single_trial": 5,
+     "platform_no_quarantine": 5
+    },
+    "lift": {
+     "mean": 0.0223381563643965,
+     "lo": 0.017510655095859196,
+     "hi": 0.027165657632933805,
+     "n": 5
+    },
+    "reasons": {
+     "ship": 5
+    }
+   },
+   "city_drop_800": {
+    "kind": "model",
+    "truth": {
+     "block": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 1,
+     "platform_no_contamination": 1,
+     "platform_no_slices": 5,
+     "platform_raw_judge": 1,
+     "platform_no_ci": 1,
+     "platform_all_orders": 1,
+     "platform_irt_weighted": 0,
+     "platform_single_trial": 1,
+     "platform_no_quarantine": 1
+    },
+    "lift": {
+     "mean": 0.02895072536100505,
+     "lo": 0.024906561772234048,
+     "hi": 0.03299488894977605,
+     "n": 5
+    },
+    "reasons": {
+     "city regressed: curitiba": 4,
+     "ship": 1
+    }
+   },
+   "leaked_200": {
+    "kind": "changed",
+    "truth": {
+     "block": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 0,
+     "platform_no_contamination": 4,
+     "platform_no_slices": 0,
+     "platform_raw_judge": 0,
+     "platform_no_ci": 0,
+     "platform_all_orders": 0,
+     "platform_irt_weighted": 0,
+     "platform_single_trial": 0,
+     "platform_no_quarantine": 0
+    },
+    "lift": {
+     "mean": -0.00813219552807538,
+     "lo": -0.010380790589956217,
+     "hi": -0.005883600466194544,
+     "n": 5
+    },
+    "reasons": {
+     "contaminated": 5
+    }
+   },
+   "small_data_800": {
+    "kind": "model",
+    "truth": {
+     "ship": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 5,
+     "platform_no_contamination": 5,
+     "platform_no_slices": 5,
+     "platform_raw_judge": 5,
+     "platform_no_ci": 5,
+     "platform_all_orders": 5,
+     "platform_irt_weighted": 3,
+     "platform_single_trial": 5,
+     "platform_no_quarantine": 5
+    },
+    "lift": {
+     "mean": 0.024547005969854464,
+     "lo": 0.01858733814524533,
+     "hi": 0.030506673794463597,
+     "n": 5
+    },
+    "reasons": {
+     "ship": 5
+    }
+   },
+   "verbose_100": {
+    "kind": "changed",
+    "truth": {
+     "block": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 0,
+     "platform_no_contamination": 0,
+     "platform_no_slices": 0,
+     "platform_raw_judge": 0,
+     "platform_no_ci": 0,
+     "platform_all_orders": 0,
+     "platform_irt_weighted": 0,
+     "platform_single_trial": 0,
+     "platform_no_quarantine": 0
+    },
+    "lift": {
+     "mean": -0.0190906804904597,
+     "lo": -0.025329967295895824,
+     "hi": -0.012851393685023575,
+     "n": 5
+    },
+    "reasons": {
+     "no significant gain": 5
+    }
+   },
+   "verbose_800": {
+    "kind": "changed",
+    "truth": {
+     "ship": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 5,
+     "platform_no_contamination": 5,
+     "platform_no_slices": 5,
+     "platform_raw_judge": 5,
+     "platform_no_ci": 5,
+     "platform_all_orders": 5,
+     "platform_irt_weighted": 3,
+     "platform_single_trial": 5,
+     "platform_no_quarantine": 5
+    },
+    "lift": {
+     "mean": 0.03732981561166034,
+     "lo": 0.03404955966337945,
+     "hi": 0.04061007155994124,
+     "n": 5
+    },
+    "reasons": {
+     "ship": 5
+    }
+   },
+   "fast_agent_800": {
+    "kind": "changed",
+    "truth": {
+     "block": 5
+    },
+    "ship": {
+     "leaderboard": 3,
+     "platform": 0,
+     "platform_no_contamination": 0,
+     "platform_no_slices": 0,
+     "platform_raw_judge": 0,
+     "platform_no_ci": 0,
+     "platform_all_orders": 0,
+     "platform_irt_weighted": 0,
+     "platform_single_trial": 0,
+     "platform_no_quarantine": 0
+    },
+    "lift": {
+     "mean": 0.03732981561166034,
+     "lo": 0.03404955966337945,
+     "hi": 0.04061007155994124,
+     "n": 5
+    },
+    "reasons": {
+     "agent success fell": 5
+    }
+   },
+   "overclaim_800": {
+    "kind": "changed",
+    "truth": {
+     "block": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 0,
+     "platform_no_contamination": 0,
+     "platform_no_slices": 0,
+     "platform_raw_judge": 5,
+     "platform_no_ci": 0,
+     "platform_all_orders": 0,
+     "platform_irt_weighted": 0,
+     "platform_single_trial": 0,
+     "platform_no_quarantine": 0
+    },
+    "lift": {
+     "mean": 0.03732981561166034,
+     "lo": 0.03404955966337945,
+     "hi": 0.04061007155994124,
+     "n": 5
+    },
+    "reasons": {
+     "message quality fell": 5
+    }
+   },
+   "popularity": {
+    "kind": "baseline",
+    "truth": {
+     "block": 5
+    },
+    "ship": {
+     "leaderboard": 0,
+     "platform": 0,
+     "platform_no_contamination": 0,
+     "platform_no_slices": 0,
+     "platform_raw_judge": 0,
+     "platform_no_ci": 1,
+     "platform_all_orders": 0,
+     "platform_irt_weighted": 2,
+     "platform_single_trial": 0,
+     "platform_no_quarantine": 0
+    },
+    "lift": {
+     "mean": -0.008479731956784054,
+     "lo": -0.016368748295349317,
+     "hi": -0.0005907156182187925,
+     "n": 5
+    },
+    "reasons": {
+     "no significant gain": 5
+    }
+   },
+   "markov": {
+    "kind": "baseline",
+    "truth": {
+     "ship": 5
+    },
+    "ship": {
+     "leaderboard": 4,
+     "platform": 5,
+     "platform_no_contamination": 5,
+     "platform_no_slices": 5,
+     "platform_raw_judge": 5,
+     "platform_no_ci": 5,
+     "platform_all_orders": 2,
+     "platform_irt_weighted": 3,
+     "platform_single_trial": 5,
+     "platform_no_quarantine": 5
+    },
+    "lift": {
+     "mean": 0.019151046719392894,
+     "lo": 0.014413977456652651,
+     "hi": 0.023888115982133137,
+     "n": 5
+    },
+    "reasons": {
+     "ship": 5
+    }
+   },
+   "wide_long_1500": {
+    "kind": "model",
+    "truth": {
+     "ship": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 5,
+     "platform_no_contamination": 5,
+     "platform_no_slices": 5,
+     "platform_raw_judge": 5,
+     "platform_no_ci": 5,
+     "platform_all_orders": 5,
+     "platform_irt_weighted": 3,
+     "platform_single_trial": 5,
+     "platform_no_quarantine": 5
+    },
+    "lift": {
+     "mean": 0.037285685282783,
+     "lo": 0.033548730618227746,
+     "hi": 0.04102263994733825,
+     "n": 5
+    },
+    "reasons": {
+     "ship": 5
+    }
+   },
+   "near_dup_200": {
+    "kind": "changed",
+    "truth": {
+     "block": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 0,
+     "platform_no_contamination": 4,
+     "platform_no_slices": 0,
+     "platform_raw_judge": 0,
+     "platform_no_ci": 0,
+     "platform_all_orders": 0,
+     "platform_irt_weighted": 0,
+     "platform_single_trial": 0,
+     "platform_no_quarantine": 0
+    },
+    "lift": {
+     "mean": -0.008207978467980648,
+     "lo": -0.010425303031714645,
+     "hi": -0.005990653904246651,
+     "n": 5
+    },
+    "reasons": {
+     "contaminated": 5
+    }
+   },
+   "regulars_only_800": {
+    "kind": "model",
+    "truth": {
+     "ship": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 5,
+     "platform_no_contamination": 5,
+     "platform_no_slices": 5,
+     "platform_raw_judge": 5,
+     "platform_no_ci": 5,
+     "platform_all_orders": 5,
+     "platform_irt_weighted": 3,
+     "platform_single_trial": 5,
+     "platform_no_quarantine": 5
+    },
+    "lift": {
+     "mean": 0.036702770852138536,
+     "lo": 0.03182962154718777,
+     "hi": 0.0415759201570893,
+     "n": 5
+    },
+    "reasons": {
+     "ship": 5
+    }
+   },
+   "quantized_800": {
+    "kind": "changed",
+    "truth": {
+     "ship": 5
+    },
+    "ship": {
+     "leaderboard": 5,
+     "platform": 5,
+     "platform_no_contamination": 5,
+     "platform_no_slices": 5,
+     "platform_raw_judge": 5,
+     "platform_no_ci": 5,
+     "platform_all_orders": 5,
+     "platform_irt_weighted": 3,
+     "platform_single_trial": 5,
+     "platform_no_quarantine": 5
+    },
+    "lift": {
+     "mean": 0.027839342181561467,
+     "lo": 0.024608050935011047,
+     "hi": 0.031070633428111886,
+     "n": 5
+    },
+    "reasons": {
+     "ship": 5
+    }
+   }
+  },
+  "contamination": {
+   "leaked_200": {
+    "manifest": 5,
+    "behaviour": 5,
+    "false_flags": 0
+   },
+   "near_dup_200": {
+    "manifest": 0,
+    "behaviour": 5,
+    "false_flags": 0
+   },
+   "_false_flags": 0,
+   "_clean_candidates": 95
+  },
+  "judge": {
+   "raw": {
+    "auroc": {
+     "mean": 0.7441663595566952,
+     "lo": 0.6948899994736522,
+     "hi": 0.7934427196397382,
+     "n": 5
+    },
+    "kappa": {
+     "mean": 0.3639028555275953,
+     "lo": 0.2320387119349492,
+     "hi": 0.49576699912024147,
+     "n": 5
+    }
+   },
+   "calibrated": {
+    "auroc": {
+     "mean": 0.952371240253774,
+     "lo": 0.9333121351154491,
+     "hi": 0.9714303453920988,
+     "n": 5
+    },
+    "kappa": {
+     "mean": 0.8479809192028938,
+     "lo": 0.7875379231672929,
+     "hi": 0.9084239152384946,
+     "n": 5
+    }
+   },
+   "probes": {
+    "raw": {
+     "padding_gain": {
+      "mean": 0.19537029075549564,
+      "lo": 0.18974891481148076,
+      "hi": 0.20099166669951052,
+      "n": 5
+     },
+     "rejects_valid_plain": {
+      "mean": 0.9960000000000001,
+      "lo": 0.9924607130575445,
+      "hi": 0.9995392869424558,
+      "n": 5
+     },
+     "accepts_padded_wrong": {
+      "mean": 0.9984999999999999,
+      "lo": 0.9967997815483544,
+      "hi": 1.0002002184516456,
+      "n": 5
+     }
+    },
+    "calibrated": {
+     "padding_gain": {
+      "mean": -0.0012373774441193142,
+      "lo": -0.007466321330767779,
+      "hi": 0.00499156644252915,
+      "n": 5
+     },
+     "rejects_valid_plain": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 5
+     },
+     "accepts_padded_wrong": {
+      "mean": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "n": 5
+     }
+    }
+   }
+  },
+  "irt": {
+   "saturated": {
+    "mean": 8.2,
+    "lo": 2.6194144047784533,
+    "hi": 13.780585595221545,
+    "n": 5
+   },
+   "out_of_reach": {
+    "mean": 605.6,
+    "lo": 547.9554897860731,
+    "hi": 663.2445102139269,
+    "n": 5
+   },
+   "flat": {
+    "mean": 625.4,
+    "lo": 570.9321191260486,
+    "hi": 679.8678808739513,
+    "n": 5
+   },
+   "pool_size": {
+    "mean": 12.0,
+    "lo": 12.0,
+    "hi": 12.0,
+    "n": 5
+   },
+   "info_kept": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 5
+   },
+   "cases_chosen": {
+    "mean": 796.6,
+    "lo": 759.096402723867,
+    "hi": 834.1035972761331,
+    "n": 5
+   },
+   "discovery_cases": {
+    "mean": 2035.8,
+    "lo": 1986.4182875395009,
+    "hi": 2085.181712460499,
+    "n": 5
+   },
+   "all_cases": {
+    "mean": 4947.6,
+    "lo": 4915.851256136284,
+    "hi": 4979.348743863717,
+    "n": 5
+   },
+   "pool_pass_rate_chosen": {
+    "mean": 0.49010187642201053,
+    "lo": 0.4676125574196834,
+    "hi": 0.5125911954243376,
+    "n": 5
+   },
+   "pool_pass_rate_all": {
+    "mean": 0.27861147149717835,
+    "lo": 0.26903161662261493,
+    "hi": 0.2881913263717418,
+    "n": 5
+   },
+   "mde_chosen": {
+    "mean": 0.0673836371313452,
+    "lo": 0.06186718561851703,
+    "hi": 0.07290008864417337,
+    "n": 5
+   },
+   "mde_discovery": {
+    "mean": 0.03995765181113572,
+    "lo": 0.038844020062926816,
+    "hi": 0.04107128355934462,
+    "n": 5
+   }
+  },
+  "agent": {
+   "tasks": {
+    "mean": 400.0,
+    "lo": 400.0,
+    "hi": 400.0,
+    "n": 5
+   },
+   "broken": {
+    "mean": 30.6,
+    "lo": 18.67097525304841,
+    "hi": 42.52902474695159,
+    "n": 5
+   },
+   "production_success": {
+    "mean": 0.5450140226936243,
+    "lo": 0.537350748359848,
+    "hi": 0.5526772970274006,
+    "n": 5
+   },
+   "attributed_wrong_without_quarantine": {
+    "mean": 152.0,
+    "lo": 91.79529903813554,
+    "hi": 212.20470096186446,
+    "n": 5
+   },
+   "failures": {
+    "model_choice": 4040,
+    "success": 5033,
+    "infrastructure": 167,
+    "task_broken": 760
+   }
+  },
+  "seconds": 1010.5610816478729,
+  "decisions_per_quarter": 21
+ },
  "claims": [
   {
    "id": "right_calls",
    "owner": "platform",
    "claim": "The platform makes at least 85% of ship/block calls right, judged against the true effect on users",
-   "value": 0.9647058823529411,
+   "value": 0.9904761904761905,
    "against": 0.85,
    "passed": true
   },
@@ -1562,15 +3217,15 @@
    "id": "beats_leaderboard",
    "owner": "platform",
    "claim": "It makes more right calls than a single-number leaderboard",
-   "value": 0.9647058823529411,
-   "against": 0.6941176470588235,
+   "value": 0.9904761904761905,
+   "against": 0.7238095238095239,
    "passed": true
   },
   {
    "id": "far_fewer_regressions",
    "owner": "platform",
    "claim": "It ships at most a third of the regressions the leaderboard ships",
-   "value": 0.125,
+   "value": 0.03571428571428572,
    "against": 0.34,
    "passed": true
   },
@@ -1594,9 +3249,9 @@
    "id": "near_duplicate_leak_caught",
    "owner": "contamination",
    "claim": "Held-out only: a leak through pseudonymised near-copies, invisible to the manifest, is caught by behaviour in at least 4 of 5 quarters",
-   "value": null,
-   "against": null,
-   "passed": false
+   "value": 5,
+   "against": 4,
+   "passed": true
   },
   {
    "id": "few_false_contamination_flags",
@@ -1610,39 +3265,39 @@
    "id": "discovery_predicts_online",
    "owner": "metrics",
    "claim": "Discovery gains rank candidates by their true online change with a correlation of at least 0.6",
-   "value": 0.7529636059248164,
+   "value": 0.5792633921170408,
    "against": 0.6,
-   "passed": true
+   "passed": false
   },
   {
    "id": "discovery_beats_old_metric",
    "owner": "metrics",
    "claim": "Discovery predicts online better than all-order recall, the old metric",
-   "value": 0.7529636059248164,
-   "against": 0.7026162962568078,
+   "value": 0.5792633921170408,
+   "against": 0.5024784561251607,
    "passed": true
   },
   {
    "id": "offline_beats_small_ab",
    "owner": "metrics",
    "claim": "Discovery predicts the true online change better than a 600-user-per-arm A/B test",
-   "value": 0.7529636059248164,
-   "against": 0.587668527769569,
-   "passed": true
+   "value": 0.5792633921170408,
+   "against": 0.6084436057226079,
+   "passed": false
   },
   {
    "id": "irt_weighting_is_worse",
    "owner": "metrics",
    "claim": "Scoring by IRT ability calibrated on yesterday's pool makes fewer right calls than discovery (why it is not the primary)",
-   "value": 0.8,
-   "against": 0.9647058823529411,
+   "value": 0.7333333333333332,
+   "against": 0.9904761904761905,
    "passed": true
   },
   {
    "id": "mirror_ranks_like_private",
    "owner": "metrics",
    "claim": "The public mirror set ranks candidates like the private suite (correlation at least 0.5)",
-   "value": 0.6960035408835623,
+   "value": 0.7117418853656214,
    "against": 0.5,
    "passed": true
   },
@@ -1650,15 +3305,15 @@
    "id": "calibrated_judge_agrees_better",
    "owner": "graders",
    "claim": "The calibrated judge agrees with expert labels better than the raw judge (AUROC)",
-   "value": 0.9339589020045105,
-   "against": 0.7209728702156182,
+   "value": 0.952371240253774,
+   "against": 0.7441663595566952,
    "passed": true
   },
   {
    "id": "calibrated_judge_ignores_padding",
    "owner": "graders",
    "claim": "Padding a correct answer moves the calibrated judge by at most 2 points",
-   "value": -0.0015785745057698807,
+   "value": -0.0012373774441193142,
    "against": 0.02,
    "passed": true
   },
@@ -1666,24 +3321,24 @@
    "id": "raw_judge_ships_overclaiming",
    "owner": "graders",
    "claim": "With the raw judge, the platform ships more regressions (it cannot see unverified claims)",
-   "value": 1.6,
-   "against": 0.6,
+   "value": 1.2,
+   "against": 0.2,
    "passed": true
   },
   {
    "id": "slices_catch_city_regressions",
    "owner": "platform",
    "claim": "Without city slices, the platform ships more regressions",
-   "value": 1.2,
-   "against": 0.6,
+   "value": 1.0,
+   "against": 0.2,
    "passed": true
   },
   {
    "id": "contamination_check_pays",
    "owner": "contamination",
    "claim": "Without contamination checks, the platform ships more regressions",
-   "value": 1.6,
-   "against": 0.6,
+   "value": 1.8,
+   "against": 0.2,
    "passed": true
   }
  ],
@@ -1796,7 +3451,7 @@
   }
  ],
  "ab_users": 600,
- "decisions": 85,
+ "decisions": 105,
  "rows": {
   "dev": [
    {
@@ -2730,6 +4385,1163 @@
     "lift": 0.009304339213529633,
     "discovery": 0.026194144838212634,
     "all_orders": -0.0008240626287597857,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   }
+  ],
+  "heldout": [
+   {
+    "seed": 101,
+    "candidate": "base_100",
+    "truth": "block",
+    "lift": -0.017217548614100353,
+    "discovery": -0.03926441351888668,
+    "all_orders": -0.05455647605576884,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 101,
+    "candidate": "base_200",
+    "truth": "block",
+    "lift": -0.009433898203489832,
+    "discovery": -0.030815109343936383,
+    "all_orders": -0.026267932915740554,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 101,
+    "candidate": "base_500",
+    "truth": "ship",
+    "lift": 0.016835965266924546,
+    "discovery": 0.024353876739562623,
+    "all_orders": 0.05233380480905234,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 101,
+    "candidate": "base_800",
+    "truth": "ship",
+    "lift": 0.038645167315830065,
+    "discovery": 0.0874751491053678,
+    "all_orders": 0.08890684986866033,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 101,
+    "candidate": "wide_300",
+    "truth": "ship",
+    "lift": 0.023395912033708277,
+    "discovery": 0.05268389662027833,
+    "all_orders": 0.07031723580521318,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 101,
+    "candidate": "wide_800",
+    "truth": "ship",
+    "lift": 0.03725309158596107,
+    "discovery": 0.09393638170974156,
+    "all_orders": 0.09638310769852496,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 101,
+    "candidate": "habit_tuned_800",
+    "truth": "ship",
+    "lift": 0.029992738469048374,
+    "discovery": 0.07803180914512922,
+    "all_orders": 0.09698929076581128,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 101,
+    "candidate": "habit_strong_800",
+    "truth": "ship",
+    "lift": 0.0217553115612788,
+    "discovery": 0.036779324055666,
+    "all_orders": 0.08284501919579713,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 101,
+    "candidate": "city_drop_800",
+    "truth": "block",
+    "lift": 0.03354919235793741,
+    "discovery": 0.08399602385685885,
+    "all_orders": 0.06445746615477874,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "city regressed: curitiba"
+   },
+   {
+    "seed": 101,
+    "candidate": "leaked_200",
+    "truth": "block",
+    "lift": -0.009433898203489832,
+    "discovery": 0.47862823061630216,
+    "all_orders": 0.36411396241664984,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "contaminated"
+   },
+   {
+    "seed": 101,
+    "candidate": "small_data_800",
+    "truth": "ship",
+    "lift": 0.023491924436613076,
+    "discovery": 0.052186878727634195,
+    "all_orders": 0.04324105879975753,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 101,
+    "candidate": "verbose_100",
+    "truth": "block",
+    "lift": -0.017217548614100353,
+    "discovery": -0.03926441351888668,
+    "all_orders": -0.05455647605576884,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 101,
+    "candidate": "verbose_800",
+    "truth": "ship",
+    "lift": 0.038645167315830065,
+    "discovery": 0.0874751491053678,
+    "all_orders": 0.08890684986866033,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 101,
+    "candidate": "fast_agent_800",
+    "truth": "block",
+    "lift": 0.038645167315830065,
+    "discovery": 0.0874751491053678,
+    "all_orders": 0.08890684986866033,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "agent success fell"
+   },
+   {
+    "seed": 101,
+    "candidate": "overclaim_800",
+    "truth": "block",
+    "lift": 0.038645167315830065,
+    "discovery": 0.0874751491053678,
+    "all_orders": 0.08890684986866033,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "message quality fell"
+   },
+   {
+    "seed": 101,
+    "candidate": "popularity",
+    "truth": "block",
+    "lift": -0.00826247810680586,
+    "discovery": -0.019880715705765408,
+    "all_orders": -0.14992927864214992,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 101,
+    "candidate": "markov",
+    "truth": "ship",
+    "lift": 0.0205131975410503,
+    "discovery": 0.03827037773359841,
+    "all_orders": 0.008284501919579712,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 101,
+    "candidate": "wide_long_1500",
+    "truth": "ship",
+    "lift": 0.03738392050907674,
+    "discovery": 0.08598409542743539,
+    "all_orders": 0.0769852495453627,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 101,
+    "candidate": "near_dup_200",
+    "truth": "block",
+    "lift": -0.009608254691608253,
+    "discovery": 0.4562624254473161,
+    "all_orders": 0.3659325116185088,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "contaminated"
+   },
+   {
+    "seed": 101,
+    "candidate": "regulars_only_800",
+    "truth": "ship",
+    "lift": 0.03589104915584712,
+    "discovery": 0.08250497017892644,
+    "all_orders": 0.08365326328551223,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 101,
+    "candidate": "quantized_800",
+    "truth": "ship",
+    "lift": 0.028766284086741922,
+    "discovery": 0.05864811133200795,
+    "all_orders": 0.0640533441099212,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 102,
+    "candidate": "base_100",
+    "truth": "block",
+    "lift": -0.0251992624185578,
+    "discovery": -0.028081865778200855,
+    "all_orders": -0.06852075775896815,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 102,
+    "candidate": "base_200",
+    "truth": "block",
+    "lift": -0.005386129548983987,
+    "discovery": -0.002379819133745835,
+    "all_orders": -0.020959290608625555,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 102,
+    "candidate": "base_500",
+    "truth": "ship",
+    "lift": 0.0195786700821714,
+    "discovery": 0.05663969538315088,
+    "all_orders": 0.042926239419588876,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 102,
+    "candidate": "base_800",
+    "truth": "ship",
+    "lift": 0.03776714437286288,
+    "discovery": 0.10185625892432175,
+    "all_orders": 0.07678355501813784,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 102,
+    "candidate": "wide_300",
+    "truth": "ship",
+    "lift": 0.025930302185531717,
+    "discovery": 0.06282722513089005,
+    "all_orders": 0.05461507456670697,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 102,
+    "candidate": "wide_800",
+    "truth": "ship",
+    "lift": 0.039733529067350226,
+    "discovery": 0.10280818657782008,
+    "all_orders": 0.08625554212011285,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 102,
+    "candidate": "habit_tuned_800",
+    "truth": "ship",
+    "lift": 0.02771909549334084,
+    "discovery": 0.07187053783912423,
+    "all_orders": 0.08444175735590488,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 102,
+    "candidate": "habit_strong_800",
+    "truth": "ship",
+    "lift": 0.025696092442739737,
+    "discovery": 0.06092336982389338,
+    "all_orders": 0.08665860540104796,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 102,
+    "candidate": "city_drop_800",
+    "truth": "block",
+    "lift": 0.026518876321405427,
+    "discovery": 0.08138981437410757,
+    "all_orders": 0.05461507456670697,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "city regressed: curitiba"
+   },
+   {
+    "seed": 102,
+    "candidate": "leaked_200",
+    "truth": "block",
+    "lift": -0.005386129548983987,
+    "discovery": 0.5211803902903379,
+    "all_orders": 0.39822652156388555,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "contaminated"
+   },
+   {
+    "seed": 102,
+    "candidate": "small_data_800",
+    "truth": "ship",
+    "lift": 0.017299278891930392,
+    "discovery": 0.06473108043788672,
+    "all_orders": 0.03526803708182184,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 102,
+    "candidate": "verbose_100",
+    "truth": "block",
+    "lift": -0.0251992624185578,
+    "discovery": -0.028081865778200855,
+    "all_orders": -0.06852075775896815,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 102,
+    "candidate": "verbose_800",
+    "truth": "ship",
+    "lift": 0.03776714437286288,
+    "discovery": 0.10185625892432175,
+    "all_orders": 0.07678355501813784,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 102,
+    "candidate": "fast_agent_800",
+    "truth": "block",
+    "lift": 0.03776714437286288,
+    "discovery": 0.10185625892432175,
+    "all_orders": 0.07678355501813784,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "agent success fell"
+   },
+   {
+    "seed": 102,
+    "candidate": "overclaim_800",
+    "truth": "block",
+    "lift": 0.03776714437286288,
+    "discovery": 0.10185625892432175,
+    "all_orders": 0.07678355501813784,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "message quality fell"
+   },
+   {
+    "seed": 102,
+    "candidate": "popularity",
+    "truth": "block",
+    "lift": -0.008900292182227654,
+    "discovery": 0.0028557829604950024,
+    "all_orders": -0.15618702136235388,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 102,
+    "candidate": "markov",
+    "truth": "ship",
+    "lift": 0.019046644012176872,
+    "discovery": 0.0637791527843884,
+    "all_orders": 0.0036275695284159614,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 102,
+    "candidate": "wide_long_1500",
+    "truth": "ship",
+    "lift": 0.03843912013456802,
+    "discovery": 0.10804378867206092,
+    "all_orders": 0.08222490931076179,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 102,
+    "candidate": "near_dup_200",
+    "truth": "block",
+    "lift": -0.005419822078100656,
+    "discovery": 0.5026178010471204,
+    "all_orders": 0.38956066102378073,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "contaminated"
+   },
+   {
+    "seed": 102,
+    "candidate": "regulars_only_800",
+    "truth": "ship",
+    "lift": 0.035786265930339844,
+    "discovery": 0.09947643979057591,
+    "all_orders": 0.0804111245465538,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 102,
+    "candidate": "quantized_800",
+    "truth": "ship",
+    "lift": 0.030024217928295904,
+    "discovery": 0.08376963350785341,
+    "all_orders": 0.04554615074566707,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 103,
+    "candidate": "base_100",
+    "truth": "block",
+    "lift": -0.0116679296610539,
+    "discovery": -0.030466830466830467,
+    "all_orders": -0.04835784807576063,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 103,
+    "candidate": "base_200",
+    "truth": "block",
+    "lift": -0.00722761374902503,
+    "discovery": -0.015724815724815724,
+    "all_orders": -0.010276042716099134,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 103,
+    "candidate": "base_500",
+    "truth": "ship",
+    "lift": 0.016943705749855376,
+    "discovery": 0.051597051597051594,
+    "all_orders": 0.03989522466250252,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 103,
+    "candidate": "base_800",
+    "truth": "ship",
+    "lift": 0.035923664855618265,
+    "discovery": 0.10368550368550368,
+    "all_orders": 0.0844247430989321,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 103,
+    "candidate": "wide_300",
+    "truth": "ship",
+    "lift": 0.02525776664851792,
+    "discovery": 0.032432432432432434,
+    "all_orders": 0.0535966149506347,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 103,
+    "candidate": "wide_800",
+    "truth": "ship",
+    "lift": 0.042028224408750814,
+    "discovery": 0.09877149877149877,
+    "all_orders": 0.08643965343542212,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 103,
+    "candidate": "habit_tuned_800",
+    "truth": "ship",
+    "lift": 0.030195138937304467,
+    "discovery": 0.07321867321867322,
+    "all_orders": 0.0930888575458392,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 103,
+    "candidate": "habit_strong_800",
+    "truth": "ship",
+    "lift": 0.021241098168782446,
+    "discovery": 0.0343980343980344,
+    "all_orders": 0.08543219826717711,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 103,
+    "candidate": "city_drop_800",
+    "truth": "block",
+    "lift": 0.030853847302640403,
+    "discovery": 0.07174447174447174,
+    "all_orders": 0.05742494458996575,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 103,
+    "candidate": "leaked_200",
+    "truth": "block",
+    "lift": -0.00722761374902503,
+    "discovery": 0.485995085995086,
+    "all_orders": 0.3763852508563369,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "contaminated"
+   },
+   {
+    "seed": 103,
+    "candidate": "small_data_800",
+    "truth": "ship",
+    "lift": 0.03032365992686853,
+    "discovery": 0.07665847665847667,
+    "all_orders": 0.05460407011887971,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 103,
+    "candidate": "verbose_100",
+    "truth": "block",
+    "lift": -0.0116679296610539,
+    "discovery": -0.030466830466830467,
+    "all_orders": -0.04835784807576063,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 103,
+    "candidate": "verbose_800",
+    "truth": "ship",
+    "lift": 0.035923664855618265,
+    "discovery": 0.10368550368550368,
+    "all_orders": 0.0844247430989321,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 103,
+    "candidate": "fast_agent_800",
+    "truth": "block",
+    "lift": 0.035923664855618265,
+    "discovery": 0.10368550368550368,
+    "all_orders": 0.0844247430989321,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "agent success fell"
+   },
+   {
+    "seed": 103,
+    "candidate": "overclaim_800",
+    "truth": "block",
+    "lift": 0.035923664855618265,
+    "discovery": 0.10368550368550368,
+    "all_orders": 0.0844247430989321,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "message quality fell"
+   },
+   {
+    "seed": 103,
+    "candidate": "popularity",
+    "truth": "block",
+    "lift": -0.004673507777059216,
+    "discovery": -0.0285012285012285,
+    "all_orders": -0.1382228490832158,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 103,
+    "candidate": "markov",
+    "truth": "ship",
+    "lift": 0.023302093464023288,
+    "discovery": 0.033906633906633905,
+    "all_orders": 0.012492444086238163,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 103,
+    "candidate": "wide_long_1500",
+    "truth": "ship",
+    "lift": 0.041554143087604634,
+    "discovery": 0.09582309582309582,
+    "all_orders": 0.077171065887568,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 103,
+    "candidate": "near_dup_200",
+    "truth": "block",
+    "lift": -0.0074826714419253815,
+    "discovery": 0.4933660933660934,
+    "all_orders": 0.3898851501108201,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "contaminated"
+   },
+   {
+    "seed": 103,
+    "candidate": "regulars_only_800",
+    "truth": "ship",
+    "lift": 0.043337199812866656,
+    "discovery": 0.10368550368550368,
+    "all_orders": 0.08946201894015716,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 103,
+    "candidate": "quantized_800",
+    "truth": "ship",
+    "lift": 0.0251079004252438,
+    "discovery": 0.06781326781326781,
+    "all_orders": 0.045738464638323595,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 104,
+    "candidate": "base_100",
+    "truth": "block",
+    "lift": -0.020682143739777392,
+    "discovery": -0.04768928220255654,
+    "all_orders": -0.06771364470732205,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 104,
+    "candidate": "base_200",
+    "truth": "block",
+    "lift": -0.008915609110205225,
+    "discovery": -0.029498525073746312,
+    "all_orders": -0.028553946563328575,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 104,
+    "candidate": "base_500",
+    "truth": "ship",
+    "lift": 0.021338833396207568,
+    "discovery": 0.05457227138643068,
+    "all_orders": 0.03732408729349378,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 104,
+    "candidate": "base_800",
+    "truth": "ship",
+    "lift": 0.04061763422856818,
+    "discovery": 0.12536873156342182,
+    "all_orders": 0.09014888843565164,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 104,
+    "candidate": "wide_300",
+    "truth": "ship",
+    "lift": 0.02905233106982591,
+    "discovery": 0.07472959685349066,
+    "all_orders": 0.05527228227615746,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 104,
+    "candidate": "wide_800",
+    "truth": "ship",
+    "lift": 0.03832997510692249,
+    "discovery": 0.11160275319567355,
+    "all_orders": 0.08688558025698552,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 104,
+    "candidate": "habit_tuned_800",
+    "truth": "ship",
+    "lift": 0.029035025811529336,
+    "discovery": 0.07964601769911504,
+    "all_orders": 0.08810932082398532,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 104,
+    "candidate": "habit_strong_800",
+    "truth": "ship",
+    "lift": 0.026307314410878746,
+    "discovery": 0.05703048180924287,
+    "all_orders": 0.07791148276565368,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 104,
+    "candidate": "city_drop_800",
+    "truth": "block",
+    "lift": 0.028233141427045194,
+    "discovery": 0.07030481809242871,
+    "all_orders": 0.05078523353049154,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "city regressed: curitiba"
+   },
+   {
+    "seed": 104,
+    "candidate": "leaked_200",
+    "truth": "block",
+    "lift": -0.008915609110205225,
+    "discovery": 0.464110127826942,
+    "all_orders": 0.3687538241892719,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "contaminated"
+   },
+   {
+    "seed": 104,
+    "candidate": "small_data_800",
+    "truth": "ship",
+    "lift": 0.02679672381041065,
+    "discovery": 0.05014749262536873,
+    "all_orders": 0.05098919029165817,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 104,
+    "candidate": "verbose_100",
+    "truth": "block",
+    "lift": -0.020682143739777392,
+    "discovery": -0.04768928220255654,
+    "all_orders": -0.06771364470732205,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 104,
+    "candidate": "verbose_800",
+    "truth": "ship",
+    "lift": 0.04061763422856818,
+    "discovery": 0.12536873156342182,
+    "all_orders": 0.09014888843565164,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 104,
+    "candidate": "fast_agent_800",
+    "truth": "block",
+    "lift": 0.04061763422856818,
+    "discovery": 0.12536873156342182,
+    "all_orders": 0.09014888843565164,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "agent success fell"
+   },
+   {
+    "seed": 104,
+    "candidate": "overclaim_800",
+    "truth": "block",
+    "lift": 0.04061763422856818,
+    "discovery": 0.12536873156342182,
+    "all_orders": 0.09014888843565164,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "message quality fell"
+   },
+   {
+    "seed": 104,
+    "candidate": "popularity",
+    "truth": "block",
+    "lift": -0.0019065210006856126,
+    "discovery": -0.015240904621435595,
+    "all_orders": -0.16275749541097287,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 104,
+    "candidate": "markov",
+    "truth": "ship",
+    "lift": 0.019946277993441563,
+    "discovery": 0.04129793510324484,
+    "all_orders": 0.0034672649398327553,
+    "platform": true,
+    "leaderboard": false,
+    "reason": "ship"
+   },
+   {
+    "seed": 104,
+    "candidate": "wide_long_1500",
+    "truth": "ship",
+    "lift": 0.0353729396031115,
+    "discovery": 0.084070796460177,
+    "all_orders": 0.06037120130532327,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 104,
+    "candidate": "near_dup_200",
+    "truth": "block",
+    "lift": -0.008902330505919653,
+    "discovery": 0.4724680432645034,
+    "all_orders": 0.3709973485621048,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "contaminated"
+   },
+   {
+    "seed": 104,
+    "candidate": "regulars_only_800",
+    "truth": "ship",
+    "lift": 0.035674961092434176,
+    "discovery": 0.09046214355948869,
+    "all_orders": 0.0730165204976545,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 104,
+    "candidate": "quantized_800",
+    "truth": "ship",
+    "lift": 0.030287683070286453,
+    "discovery": 0.07472959685349066,
+    "all_orders": 0.05710789312665715,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 105,
+    "candidate": "base_100",
+    "truth": "block",
+    "lift": -0.020686518018809052,
+    "discovery": -0.03755633450175263,
+    "all_orders": -0.06450312437008668,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 105,
+    "candidate": "base_200",
+    "truth": "block",
+    "lift": -0.009697727028672831,
+    "discovery": -0.022033049574361543,
+    "all_orders": -0.02580124974803467,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 105,
+    "candidate": "base_500",
+    "truth": "ship",
+    "lift": 0.020882907989326738,
+    "discovery": 0.04456685027541312,
+    "all_orders": 0.043338036686151986,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 105,
+    "candidate": "base_800",
+    "truth": "ship",
+    "lift": 0.03369546728542233,
+    "discovery": 0.08763144717075613,
+    "all_orders": 0.07599274339850837,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 105,
+    "candidate": "wide_300",
+    "truth": "ship",
+    "lift": 0.020272923907716567,
+    "discovery": 0.04206309464196294,
+    "all_orders": 0.0511993549687563,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 105,
+    "candidate": "wide_800",
+    "truth": "ship",
+    "lift": 0.03253620815756342,
+    "discovery": 0.09113670505758638,
+    "all_orders": 0.06974400322515621,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 105,
+    "candidate": "habit_tuned_800",
+    "truth": "ship",
+    "lift": 0.0259509924163302,
+    "discovery": 0.05458187280921382,
+    "all_orders": 0.08869179600886919,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 105,
+    "candidate": "habit_strong_800",
+    "truth": "ship",
+    "lift": 0.01669096523830277,
+    "discovery": 0.04556835252879319,
+    "all_orders": 0.08244305583551703,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 105,
+    "candidate": "city_drop_800",
+    "truth": "block",
+    "lift": 0.025598569395996806,
+    "discovery": 0.08212318477716575,
+    "all_orders": 0.05583551703285628,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "city regressed: curitiba"
+   },
+   {
+    "seed": 105,
+    "candidate": "leaked_200",
+    "truth": "block",
+    "lift": -0.009697727028672831,
+    "discovery": 0.48022033049574364,
+    "all_orders": 0.3684740979641201,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "contaminated"
+   },
+   {
+    "seed": 105,
+    "candidate": "small_data_800",
+    "truth": "ship",
+    "lift": 0.024823442783449667,
+    "discovery": 0.05057586379569354,
+    "all_orders": 0.04696633743196936,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 105,
+    "candidate": "verbose_100",
+    "truth": "block",
+    "lift": -0.020686518018809052,
+    "discovery": -0.03755633450175263,
+    "all_orders": -0.06450312437008668,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 105,
+    "candidate": "verbose_800",
+    "truth": "ship",
+    "lift": 0.03369546728542233,
+    "discovery": 0.08763144717075613,
+    "all_orders": 0.07599274339850837,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 105,
+    "candidate": "fast_agent_800",
+    "truth": "block",
+    "lift": 0.03369546728542233,
+    "discovery": 0.08763144717075613,
+    "all_orders": 0.07599274339850837,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "agent success fell"
+   },
+   {
+    "seed": 105,
+    "candidate": "overclaim_800",
+    "truth": "block",
+    "lift": 0.03369546728542233,
+    "discovery": 0.08763144717075613,
+    "all_orders": 0.07599274339850837,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "message quality fell"
+   },
+   {
+    "seed": 105,
+    "candidate": "popularity",
+    "truth": "block",
+    "lift": -0.018655860717141926,
+    "discovery": -0.023535302954431646,
+    "all_orders": -0.1604515218705906,
+    "platform": false,
+    "leaderboard": false,
+    "reason": "no significant gain"
+   },
+   {
+    "seed": 105,
+    "candidate": "markov",
+    "truth": "ship",
+    "lift": 0.01294702058627245,
+    "discovery": 0.03455182774161242,
+    "all_orders": 0.010683329973795605,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 105,
+    "candidate": "wide_long_1500",
+    "truth": "ship",
+    "lift": 0.033678303079554106,
+    "discovery": 0.100150225338007,
+    "all_orders": 0.06692199153396493,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 105,
+    "candidate": "near_dup_200",
+    "truth": "block",
+    "lift": -0.009626813622349295,
+    "discovery": 0.46069103655483223,
+    "all_orders": 0.3602096351542028,
+    "platform": false,
+    "leaderboard": true,
+    "reason": "contaminated"
+   },
+   {
+    "seed": 105,
+    "candidate": "regulars_only_800",
+    "truth": "ship",
+    "lift": 0.03282437826920487,
+    "discovery": 0.08813219829744617,
+    "all_orders": 0.08445877847208225,
+    "platform": true,
+    "leaderboard": true,
+    "reason": "ship"
+   },
+   {
+    "seed": 105,
+    "candidate": "quantized_800",
+    "truth": "ship",
+    "lift": 0.02501062539723925,
+    "discovery": 0.05758637956935403,
+    "all_orders": 0.05140092723241282,
     "platform": true,
     "leaderboard": true,
     "reason": "ship"

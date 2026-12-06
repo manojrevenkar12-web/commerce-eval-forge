@@ -158,6 +158,15 @@ def dev_vs_heldout(dev: dict, held: dict) -> str:
     return _table(["", "Development quarters", "Held-out quarters"], rows)
 
 
+def clean_agreement(r: dict) -> dict:
+    """Agreement without the candidates that saw the test answers (the platform blocks those before scoring)."""
+    from scipy import stats
+    rows = [b for run in r["runs"] for n, b in run["candidates"].items() if "leak" not in n and "dup" not in n]
+    y = [b["truth"]["lift"] for b in rows]
+    return {k: float(stats.spearmanr([b[k] for b in rows], y).statistic)
+            for k in ("discovery_all", "recall_all", "discovery_irt", "observed_ab")}
+
+
 def _W() -> dict:
     return yaml.safe_load((CONFIG / "world.yml").read_text(encoding="utf-8"))
 
@@ -187,6 +196,10 @@ def build() -> dict:
         "agent_leader": pp(d_(r, "leaderboard", "agent_success_lost"), 1, False),
         "cases_platform": num(d_(r, "platform", "cases_scored")),
         "cases_leader": num(d_(r, "leaderboard", "cases_scored")),
+        "rho_disc_clean": num(clean_agreement(r)["discovery_all"], 2),
+        "rho_all_clean": num(clean_agreement(r)["recall_all"], 2),
+        "rho_ab_clean": num(clean_agreement(r)["observed_ab"], 2),
+        "wrong_noci": num(d_(r, "platform_no_ci", "wrong_ships"), 1),
         "rho_disc": num(r["agreement"]["discovery_all"], 2), "rho_all": num(r["agreement"]["recall_all"], 2),
         "rho_irt": num(r["agreement"]["discovery_irt"], 2), "rho_ab": num(r["agreement"]["observed_ab"], 2),
         "ab_users": num(_W()["ab_users_per_arm"]),

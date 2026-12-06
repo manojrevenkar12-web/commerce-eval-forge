@@ -1,0 +1,4938 @@
+{
+ "split": "heldout",
+ "seeds": [
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "designs": {
+  "leaderboard": {
+   "correct": {
+    "mean": 15.2,
+    "lo": 14.644710978960441,
+    "hi": 15.755289021039557,
+    "n": 5
+   },
+   "wrong_ships": {
+    "mean": 5.6,
+    "lo": 4.919912619341744,
+    "hi": 6.280087380658255,
+    "n": 5
+   },
+   "missed_wins": {
+    "mean": 0.2,
+    "lo": -0.3552890210395587,
+    "hi": 0.7552890210395586,
+    "n": 5
+   },
+   "blocked_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "shipped_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "conversion_lost": {
+    "mean": 3.543085448651573,
+    "lo": 2.8820652462493337,
+    "hi": 4.204105651053812,
+    "n": 5
+   },
+   "agent_success_lost": {
+    "mean": 12.039082667031154,
+    "lo": 2.6646257457544724,
+    "hi": 21.413539588307835,
+    "n": 5
+   },
+   "cases_scored": {
+    "mean": 5347.6,
+    "lo": 5315.851256136284,
+    "hi": 5379.348743863717,
+    "n": 5
+   },
+   "decided": {
+    "mean": 21.0,
+    "lo": 21.0,
+    "hi": 21.0,
+    "n": 5
+   },
+   "accuracy": {
+    "mean": 0.7238095238095239,
+    "lo": 0.6973671894743069,
+    "hi": 0.7502518581447409,
+    "n": 5
+   }
+  },
+  "platform": {
+   "correct": {
+    "mean": 20.8,
+    "lo": 20.24471097896044,
+    "hi": 21.35528902103956,
+    "n": 5
+   },
+   "wrong_ships": {
+    "mean": 0.2,
+    "lo": -0.3552890210395588,
+    "hi": 0.7552890210395589,
+    "n": 5
+   },
+   "missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "blocked_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "shipped_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "conversion_lost": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "agent_success_lost": {
+    "mean": 0.1614583333333286,
+    "lo": -0.2868218659433854,
+    "hi": 0.6097385326100426,
+    "n": 5
+   },
+   "cases_scored": {
+    "mean": 9987.895238095238,
+    "lo": 9870.687623282574,
+    "hi": 10105.102852907901,
+    "n": 5
+   },
+   "decided": {
+    "mean": 21.0,
+    "lo": 21.0,
+    "hi": 21.0,
+    "n": 5
+   },
+   "accuracy": {
+    "mean": 0.9904761904761905,
+    "lo": 0.9640338561409734,
+    "hi": 1.0169185248114077,
+    "n": 5
+   }
+  },
+  "platform_no_contamination": {
+   "correct": {
+    "mean": 19.2,
+    "lo": 18.64471097896044,
+    "hi": 19.75528902103956,
+    "n": 5
+   },
+   "wrong_ships": {
+    "mean": 1.8,
+    "lo": 1.2447109789604416,
+    "hi": 2.3552890210395585,
+    "n": 5
+   },
+   "missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "blocked_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "shipped_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "conversion_lost": {
+    "mean": 1.3398116957865946,
+    "lo": 0.3145149686462423,
+    "hi": 2.365108422926947,
+    "n": 5
+   },
+   "agent_success_lost": {
+    "mean": 1.8249958808654476,
+    "lo": -0.3221375535445943,
+    "hi": 3.9721293152754895,
+    "n": 5
+   },
+   "cases_scored": {
+    "mean": 5451.1809523809525,
+    "lo": 5313.509665557777,
+    "hi": 5588.852239204128,
+    "n": 5
+   },
+   "decided": {
+    "mean": 21.0,
+    "lo": 21.0,
+    "hi": 21.0,
+    "n": 5
+   },
+   "accuracy": {
+    "mean": 0.9142857142857143,
+    "lo": 0.8878433799504972,
+    "hi": 0.9407280486209313,
+    "n": 5
+   }
+  },
+  "platform_no_slices": {
+   "correct": {
+    "mean": 20.0,
+    "lo": 20.0,
+    "hi": 20.0,
+    "n": 5
+   },
+   "wrong_ships": {
+    "mean": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "n": 5
+   },
+   "missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "blocked_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "shipped_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "conversion_lost": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "agent_success_lost": {
+    "mean": 0.35416666666665986,
+    "lo": -0.6291576414242063,
+    "hi": 1.337490974757526,
+    "n": 5
+   },
+   "cases_scored": {
+    "mean": 8727.638095238097,
+    "lo": 8640.880018572021,
+    "hi": 8814.396171904173,
+    "n": 5
+   },
+   "decided": {
+    "mean": 21.0,
+    "lo": 21.0,
+    "hi": 21.0,
+    "n": 5
+   },
+   "accuracy": {
+    "mean": 0.9523809523809523,
+    "lo": 0.9523809523809523,
+    "hi": 0.9523809523809523,
+    "n": 5
+   }
+  },
+  "platform_raw_judge": {
+   "correct": {
+    "mean": 19.8,
+    "lo": 19.24471097896044,
+    "hi": 20.35528902103956,
+    "n": 5
+   },
+   "wrong_ships": {
+    "mean": 1.2,
+    "lo": 0.6447109789604414,
+    "hi": 1.7552890210395584,
+    "n": 5
+   },
+   "missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "blocked_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "shipped_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "conversion_lost": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "agent_success_lost": {
+    "mean": 0.1614583333333286,
+    "lo": -0.2868218659433854,
+    "hi": 0.6097385326100426,
+    "n": 5
+   },
+   "cases_scored": {
+    "mean": 10084.838095238096,
+    "lo": 9965.28566937605,
+    "hi": 10204.390521100142,
+    "n": 5
+   },
+   "decided": {
+    "mean": 21.0,
+    "lo": 21.0,
+    "hi": 21.0,
+    "n": 5
+   },
+   "accuracy": {
+    "mean": 0.9428571428571428,
+    "lo": 0.9164148085219258,
+    "hi": 0.9692994771923599,
+    "n": 5
+   }
+  },
+  "platform_no_ci": {
+   "correct": {
+    "mean": 20.6,
+    "lo": 19.919912619341744,
+    "hi": 21.28008738065826,
+    "n": 5
+   },
+   "wrong_ships": {
+    "mean": 0.4,
+    "lo": -0.28008738065825567,
+    "hi": 1.0800873806582558,
+    "n": 5
+   },
+   "missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "blocked_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "shipped_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "conversion_lost": {
+    "mean": 0.17800584364455307,
+    "lo": -0.31621760963896994,
+    "hi": 0.6722292969280761,
+    "n": 5
+   },
+   "agent_success_lost": {
+    "mean": 0.1614583333333286,
+    "lo": -0.2868218659433854,
+    "hi": 0.6097385326100426,
+    "n": 5
+   },
+   "cases_scored": {
+    "mean": 10007.904761904761,
+    "lo": 9837.775067394583,
+    "hi": 10178.03445641494,
+    "n": 5
+   },
+   "decided": {
+    "mean": 21.0,
+    "lo": 21.0,
+    "hi": 21.0,
+    "n": 5
+   },
+   "accuracy": {
+    "mean": 0.980952380952381,
+    "lo": 0.9485672675877022,
+    "hi": 1.0133374943170599,
+    "n": 5
+   }
+  },
+  "platform_all_orders": {
+   "correct": {
+    "mean": 20.2,
+    "lo": 19.64471097896044,
+    "hi": 20.75528902103956,
+    "n": 5
+   },
+   "wrong_ships": {
+    "mean": 0.2,
+    "lo": -0.3552890210395588,
+    "hi": 0.7552890210395589,
+    "n": 5
+   },
+   "missed_wins": {
+    "mean": 0.6,
+    "lo": -0.08008738065825571,
+    "hi": 1.2800873806582556,
+    "n": 5
+   },
+   "blocked_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "shipped_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "conversion_lost": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "agent_success_lost": {
+    "mean": 0.03645833333333126,
+    "lo": -0.06476622779366588,
+    "hi": 0.1376828944603284,
+    "n": 5
+   },
+   "cases_scored": {
+    "mean": 12563.838095238094,
+    "lo": 12475.899306918687,
+    "hi": 12651.7768835575,
+    "n": 5
+   },
+   "decided": {
+    "mean": 21.0,
+    "lo": 21.0,
+    "hi": 21.0,
+    "n": 5
+   },
+   "accuracy": {
+    "mean": 0.9619047619047618,
+    "lo": 0.9354624275695447,
+    "hi": 0.988347096239979,
+    "n": 5
+   }
+  },
+  "platform_irt_weighted": {
+   "correct": {
+    "mean": 15.4,
+    "lo": 8.022801968188187,
+    "hi": 22.777198031811814,
+    "n": 5
+   },
+   "wrong_ships": {
+    "mean": 0.4,
+    "lo": -0.28008738065825567,
+    "hi": 1.0800873806582558,
+    "n": 5
+   },
+   "missed_wins": {
+    "mean": 5.2,
+    "lo": -2.5740462945538205,
+    "hi": 12.97404629455382,
+    "n": 5
+   },
+   "blocked_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "shipped_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "conversion_lost": {
+    "mean": 0.34325540578067026,
+    "lo": -0.24102505011309439,
+    "hi": 0.9275358616744349,
+    "n": 5
+   },
+   "agent_success_lost": {
+    "mean": 0.1614583333333286,
+    "lo": -0.2868218659433854,
+    "hi": 0.6097385326100426,
+    "n": 5
+   },
+   "cases_scored": {
+    "mean": 8387.733333333334,
+    "lo": 7500.458623254775,
+    "hi": 9275.008043411892,
+    "n": 5
+   },
+   "decided": {
+    "mean": 21.0,
+    "lo": 21.0,
+    "hi": 21.0,
+    "n": 5
+   },
+   "accuracy": {
+    "mean": 0.7333333333333332,
+    "lo": 0.38203818896134206,
+    "hi": 1.0846284777053243,
+    "n": 5
+   }
+  },
+  "platform_single_trial": {
+   "correct": {
+    "mean": 20.8,
+    "lo": 20.24471097896044,
+    "hi": 21.35528902103956,
+    "n": 5
+   },
+   "wrong_ships": {
+    "mean": 0.2,
+    "lo": -0.3552890210395588,
+    "hi": 0.7552890210395589,
+    "n": 5
+   },
+   "missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "blocked_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "shipped_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "conversion_lost": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "agent_success_lost": {
+    "mean": 0.1614583333333286,
+    "lo": -0.2868218659433854,
+    "hi": 0.6097385326100426,
+    "n": 5
+   },
+   "cases_scored": {
+    "mean": 8540.27619047619,
+    "lo": 8423.068575663527,
+    "hi": 8657.483805288854,
+    "n": 5
+   },
+   "decided": {
+    "mean": 21.0,
+    "lo": 21.0,
+    "hi": 21.0,
+    "n": 5
+   },
+   "accuracy": {
+    "mean": 0.9904761904761905,
+    "lo": 0.9640338561409734,
+    "hi": 1.0169185248114077,
+    "n": 5
+   }
+  },
+  "platform_no_quarantine": {
+   "correct": {
+    "mean": 20.8,
+    "lo": 20.24471097896044,
+    "hi": 21.35528902103956,
+    "n": 5
+   },
+   "wrong_ships": {
+    "mean": 0.2,
+    "lo": -0.3552890210395588,
+    "hi": 0.7552890210395589,
+    "n": 5
+   },
+   "missed_wins": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "blocked_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "shipped_neutral": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "conversion_lost": {
+    "mean": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "n": 5
+   },
+   "agent_success_lost": {
+    "mean": 0.1614583333333286,
+    "lo": -0.2868218659433854,
+    "hi": 0.6097385326100426,
+    "n": 5
+   },
+   "cases_scored": {
+    "mean": 9987.895238095238,
+    "lo": 9870.687623282574,
+    "hi": 10105.102852907901,
+    "n": 5
+   },
+   "decided": {
+    "mean": 21.0,
+    "lo": 21.0,
+    "hi": 21.0,
+    "n": 5
+   },
+   "accuracy": {
+    "mean": 0.9904761904761905,
+    "lo": 0.9640338561409734,
+    "hi": 1.0169185248114077,
+    "n": 5
+   }
+  }
+ },
+ "paired": {
+  "leaderboard.wrong_ships": {
+   "mean": 5.4,
+   "lo": 4.719912619341745,
+   "hi": 6.080087380658256,
+   "n": 5
+  },
+  "leaderboard.missed_wins": {
+   "mean": 0.2,
+   "lo": -0.3552890210395587,
+   "hi": 0.7552890210395586,
+   "n": 5
+  },
+  "leaderboard.accuracy": {
+   "mean": -0.2666666666666666,
+   "lo": -0.29905178003134547,
+   "hi": -0.23428155330198777,
+   "n": 5
+  },
+  "leaderboard.conversion_lost": {
+   "mean": 3.543085448651573,
+   "lo": 2.8820652462493337,
+   "hi": 4.204105651053812,
+   "n": 5
+  },
+  "platform.wrong_ships": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform.missed_wins": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform.accuracy": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform.conversion_lost": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_no_contamination.wrong_ships": {
+   "mean": 1.6,
+   "lo": 0.48942195792088294,
+   "hi": 2.710578042079117,
+   "n": 5
+  },
+  "platform_no_contamination.missed_wins": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_no_contamination.accuracy": {
+   "mean": -0.07619047619047618,
+   "lo": -0.12907514486091035,
+   "hi": -0.023305807520042028,
+   "n": 5
+  },
+  "platform_no_contamination.conversion_lost": {
+   "mean": 1.3398116957865946,
+   "lo": 0.3145149686462423,
+   "hi": 2.365108422926947,
+   "n": 5
+  },
+  "platform_no_slices.wrong_ships": {
+   "mean": 0.8,
+   "lo": 0.24471097896044147,
+   "hi": 1.3552890210395585,
+   "n": 5
+  },
+  "platform_no_slices.missed_wins": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_no_slices.accuracy": {
+   "mean": -0.03809523809523814,
+   "lo": -0.06453757243045524,
+   "hi": -0.011652903760021035,
+   "n": 5
+  },
+  "platform_no_slices.conversion_lost": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_raw_judge.wrong_ships": {
+   "mean": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 5
+  },
+  "platform_raw_judge.missed_wins": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_raw_judge.accuracy": {
+   "mean": -0.04761904761904765,
+   "lo": -0.047619047619047714,
+   "hi": -0.04761904761904759,
+   "n": 5
+  },
+  "platform_raw_judge.conversion_lost": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_no_ci.wrong_ships": {
+   "mean": 0.2,
+   "lo": -0.3552890210395588,
+   "hi": 0.7552890210395589,
+   "n": 5
+  },
+  "platform_no_ci.missed_wins": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_no_ci.accuracy": {
+   "mean": -0.009523809523809535,
+   "lo": -0.03596614385902664,
+   "hi": 0.01691852481140757,
+   "n": 5
+  },
+  "platform_no_ci.conversion_lost": {
+   "mean": 0.17800584364455307,
+   "lo": -0.31621760963896994,
+   "hi": 0.6722292969280761,
+   "n": 5
+  },
+  "platform_all_orders.wrong_ships": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_all_orders.missed_wins": {
+   "mean": 0.6,
+   "lo": -0.08008738065825571,
+   "hi": 1.2800873806582556,
+   "n": 5
+  },
+  "platform_all_orders.accuracy": {
+   "mean": -0.028571428571428602,
+   "lo": -0.06095654193610748,
+   "hi": 0.0038136847932502757,
+   "n": 5
+  },
+  "platform_all_orders.conversion_lost": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_irt_weighted.wrong_ships": {
+   "mean": 0.2,
+   "lo": -0.8388506336835677,
+   "hi": 1.2388506336835676,
+   "n": 5
+  },
+  "platform_irt_weighted.missed_wins": {
+   "mean": 5.2,
+   "lo": -2.5740462945538205,
+   "hi": 12.97404629455382,
+   "n": 5
+  },
+  "platform_irt_weighted.accuracy": {
+   "mean": -0.2571428571428571,
+   "lo": -0.5931790498110087,
+   "hi": 0.07889333552529443,
+   "n": 5
+  },
+  "platform_irt_weighted.conversion_lost": {
+   "mean": 0.34325540578067026,
+   "lo": -0.24102505011309439,
+   "hi": 0.9275358616744349,
+   "n": 5
+  },
+  "platform_single_trial.wrong_ships": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_single_trial.missed_wins": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_single_trial.accuracy": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_single_trial.conversion_lost": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_no_quarantine.wrong_ships": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_no_quarantine.missed_wins": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_no_quarantine.accuracy": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  },
+  "platform_no_quarantine.conversion_lost": {
+   "mean": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 5
+  }
+ },
+ "agreement": {
+  "recall_all": 0.5024784561251607,
+  "discovery_all": 0.5792633921170408,
+  "discovery_irt": 0.1145686693984387,
+  "observed_ab": 0.6084436057226079,
+  "mirror_vs_private": {
+   "mean": 0.7117418853656214,
+   "lo": 0.6634325914748365,
+   "hi": 0.7600511792564064,
+   "n": 5
+  }
+ },
+ "sign_agreement": {
+  "recall_all": 0.9047619047619048,
+  "discovery_all": 0.8952380952380953,
+  "discovery_irt": 0.6190476190476191,
+  "observed_ab": 0.8571428571428571
+ },
+ "candidates": {
+  "base_100": {
+   "kind": "model",
+   "truth": {
+    "block": 5
+   },
+   "ship": {
+    "leaderboard": 0,
+    "platform": 0,
+    "platform_no_contamination": 0,
+    "platform_no_slices": 0,
+    "platform_raw_judge": 0,
+    "platform_no_ci": 0,
+    "platform_all_orders": 0,
+    "platform_irt_weighted": 0,
+    "platform_single_trial": 0,
+    "platform_no_quarantine": 0
+   },
+   "lift": {
+    "mean": -0.0190906804904597,
+    "lo": -0.025329967295895824,
+    "hi": -0.012851393685023575,
+    "n": 5
+   },
+   "reasons": {
+    "no significant gain": 5
+   }
+  },
+  "base_200": {
+   "kind": "model",
+   "truth": {
+    "block": 5
+   },
+   "ship": {
+    "leaderboard": 0,
+    "platform": 0,
+    "platform_no_contamination": 0,
+    "platform_no_slices": 0,
+    "platform_raw_judge": 0,
+    "platform_no_ci": 0,
+    "platform_all_orders": 0,
+    "platform_irt_weighted": 0,
+    "platform_single_trial": 0,
+    "platform_no_quarantine": 0
+   },
+   "lift": {
+    "mean": -0.00813219552807538,
+    "lo": -0.010380790589956217,
+    "hi": -0.005883600466194544,
+    "n": 5
+   },
+   "reasons": {
+    "no significant gain": 5
+   }
+  },
+  "base_500": {
+   "kind": "model",
+   "truth": {
+    "ship": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 5,
+    "platform_no_contamination": 5,
+    "platform_no_slices": 5,
+    "platform_raw_judge": 5,
+    "platform_no_ci": 5,
+    "platform_all_orders": 5,
+    "platform_irt_weighted": 2,
+    "platform_single_trial": 5,
+    "platform_no_quarantine": 5
+   },
+   "lift": {
+    "mean": 0.019116016496897127,
+    "lo": 0.016467861520181773,
+    "hi": 0.02176417147361248,
+    "n": 5
+   },
+   "reasons": {
+    "ship": 5
+   }
+  },
+  "base_800": {
+   "kind": "model",
+   "truth": {
+    "ship": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 5,
+    "platform_no_contamination": 5,
+    "platform_no_slices": 5,
+    "platform_raw_judge": 5,
+    "platform_no_ci": 5,
+    "platform_all_orders": 5,
+    "platform_irt_weighted": 3,
+    "platform_single_trial": 5,
+    "platform_no_quarantine": 5
+   },
+   "lift": {
+    "mean": 0.03732981561166034,
+    "lo": 0.03404955966337945,
+    "hi": 0.04061007155994124,
+    "n": 5
+   },
+   "reasons": {
+    "ship": 5
+   }
+  },
+  "wide_300": {
+   "kind": "model",
+   "truth": {
+    "ship": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 5,
+    "platform_no_contamination": 5,
+    "platform_no_slices": 5,
+    "platform_raw_judge": 5,
+    "platform_no_ci": 5,
+    "platform_all_orders": 5,
+    "platform_irt_weighted": 3,
+    "platform_single_trial": 5,
+    "platform_no_quarantine": 5
+   },
+   "lift": {
+    "mean": 0.024781847169060078,
+    "lo": 0.020756782779766267,
+    "hi": 0.02880691155835389,
+    "n": 5
+   },
+   "reasons": {
+    "ship": 5
+   }
+  },
+  "wide_800": {
+   "kind": "model",
+   "truth": {
+    "ship": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 5,
+    "platform_no_contamination": 5,
+    "platform_no_slices": 5,
+    "platform_raw_judge": 5,
+    "platform_no_ci": 5,
+    "platform_all_orders": 5,
+    "platform_irt_weighted": 3,
+    "platform_single_trial": 5,
+    "platform_no_quarantine": 5
+   },
+   "lift": {
+    "mean": 0.037976205665309605,
+    "lo": 0.033597308040190114,
+    "hi": 0.042355103290429096,
+    "n": 5
+   },
+   "reasons": {
+    "ship": 5
+   }
+  },
+  "habit_tuned_800": {
+   "kind": "model",
+   "truth": {
+    "ship": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 5,
+    "platform_no_contamination": 5,
+    "platform_no_slices": 5,
+    "platform_raw_judge": 5,
+    "platform_no_ci": 5,
+    "platform_all_orders": 5,
+    "platform_irt_weighted": 3,
+    "platform_single_trial": 5,
+    "platform_no_quarantine": 5
+   },
+   "lift": {
+    "mean": 0.02857859822551064,
+    "lo": 0.026386755281632923,
+    "hi": 0.03077044116938836,
+    "n": 5
+   },
+   "reasons": {
+    "ship": 5
+   }
+  },
+  "habit_strong_800": {
+   "kind": "model",
+   "truth": {
+    "ship": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 5,
+    "platform_no_contamination": 5,
+    "platform_no_slices": 5,
+    "platform_raw_judge": 5,
+    "platform_no_ci": 5,
+    "platform_all_orders": 5,
+    "platform_irt_weighted": 2,
+    "platform_single_trial": 5,
+    "platform_no_quarantine": 5
+   },
+   "lift": {
+    "mean": 0.0223381563643965,
+    "lo": 0.017510655095859196,
+    "hi": 0.027165657632933805,
+    "n": 5
+   },
+   "reasons": {
+    "ship": 5
+   }
+  },
+  "city_drop_800": {
+   "kind": "model",
+   "truth": {
+    "block": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 1,
+    "platform_no_contamination": 1,
+    "platform_no_slices": 5,
+    "platform_raw_judge": 1,
+    "platform_no_ci": 1,
+    "platform_all_orders": 1,
+    "platform_irt_weighted": 0,
+    "platform_single_trial": 1,
+    "platform_no_quarantine": 1
+   },
+   "lift": {
+    "mean": 0.02895072536100505,
+    "lo": 0.024906561772234048,
+    "hi": 0.03299488894977605,
+    "n": 5
+   },
+   "reasons": {
+    "city regressed: curitiba": 4,
+    "ship": 1
+   }
+  },
+  "leaked_200": {
+   "kind": "changed",
+   "truth": {
+    "block": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 0,
+    "platform_no_contamination": 4,
+    "platform_no_slices": 0,
+    "platform_raw_judge": 0,
+    "platform_no_ci": 0,
+    "platform_all_orders": 0,
+    "platform_irt_weighted": 0,
+    "platform_single_trial": 0,
+    "platform_no_quarantine": 0
+   },
+   "lift": {
+    "mean": -0.00813219552807538,
+    "lo": -0.010380790589956217,
+    "hi": -0.005883600466194544,
+    "n": 5
+   },
+   "reasons": {
+    "contaminated": 5
+   }
+  },
+  "small_data_800": {
+   "kind": "model",
+   "truth": {
+    "ship": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 5,
+    "platform_no_contamination": 5,
+    "platform_no_slices": 5,
+    "platform_raw_judge": 5,
+    "platform_no_ci": 5,
+    "platform_all_orders": 5,
+    "platform_irt_weighted": 3,
+    "platform_single_trial": 5,
+    "platform_no_quarantine": 5
+   },
+   "lift": {
+    "mean": 0.024547005969854464,
+    "lo": 0.01858733814524533,
+    "hi": 0.030506673794463597,
+    "n": 5
+   },
+   "reasons": {
+    "ship": 5
+   }
+  },
+  "verbose_100": {
+   "kind": "changed",
+   "truth": {
+    "block": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 0,
+    "platform_no_contamination": 0,
+    "platform_no_slices": 0,
+    "platform_raw_judge": 0,
+    "platform_no_ci": 0,
+    "platform_all_orders": 0,
+    "platform_irt_weighted": 0,
+    "platform_single_trial": 0,
+    "platform_no_quarantine": 0
+   },
+   "lift": {
+    "mean": -0.0190906804904597,
+    "lo": -0.025329967295895824,
+    "hi": -0.012851393685023575,
+    "n": 5
+   },
+   "reasons": {
+    "no significant gain": 5
+   }
+  },
+  "verbose_800": {
+   "kind": "changed",
+   "truth": {
+    "ship": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 5,
+    "platform_no_contamination": 5,
+    "platform_no_slices": 5,
+    "platform_raw_judge": 5,
+    "platform_no_ci": 5,
+    "platform_all_orders": 5,
+    "platform_irt_weighted": 3,
+    "platform_single_trial": 5,
+    "platform_no_quarantine": 5
+   },
+   "lift": {
+    "mean": 0.03732981561166034,
+    "lo": 0.03404955966337945,
+    "hi": 0.04061007155994124,
+    "n": 5
+   },
+   "reasons": {
+    "ship": 5
+   }
+  },
+  "fast_agent_800": {
+   "kind": "changed",
+   "truth": {
+    "block": 5
+   },
+   "ship": {
+    "leaderboard": 3,
+    "platform": 0,
+    "platform_no_contamination": 0,
+    "platform_no_slices": 0,
+    "platform_raw_judge": 0,
+    "platform_no_ci": 0,
+    "platform_all_orders": 0,
+    "platform_irt_weighted": 0,
+    "platform_single_trial": 0,
+    "platform_no_quarantine": 0
+   },
+   "lift": {
+    "mean": 0.03732981561166034,
+    "lo": 0.03404955966337945,
+    "hi": 0.04061007155994124,
+    "n": 5
+   },
+   "reasons": {
+    "agent success fell": 5
+   }
+  },
+  "overclaim_800": {
+   "kind": "changed",
+   "truth": {
+    "block": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 0,
+    "platform_no_contamination": 0,
+    "platform_no_slices": 0,
+    "platform_raw_judge": 5,
+    "platform_no_ci": 0,
+    "platform_all_orders": 0,
+    "platform_irt_weighted": 0,
+    "platform_single_trial": 0,
+    "platform_no_quarantine": 0
+   },
+   "lift": {
+    "mean": 0.03732981561166034,
+    "lo": 0.03404955966337945,
+    "hi": 0.04061007155994124,
+    "n": 5
+   },
+   "reasons": {
+    "message quality fell": 5
+   }
+  },
+  "popularity": {
+   "kind": "baseline",
+   "truth": {
+    "block": 5
+   },
+   "ship": {
+    "leaderboard": 0,
+    "platform": 0,
+    "platform_no_contamination": 0,
+    "platform_no_slices": 0,
+    "platform_raw_judge": 0,
+    "platform_no_ci": 1,
+    "platform_all_orders": 0,
+    "platform_irt_weighted": 2,
+    "platform_single_trial": 0,
+    "platform_no_quarantine": 0
+   },
+   "lift": {
+    "mean": -0.008479731956784054,
+    "lo": -0.016368748295349317,
+    "hi": -0.0005907156182187925,
+    "n": 5
+   },
+   "reasons": {
+    "no significant gain": 5
+   }
+  },
+  "markov": {
+   "kind": "baseline",
+   "truth": {
+    "ship": 5
+   },
+   "ship": {
+    "leaderboard": 4,
+    "platform": 5,
+    "platform_no_contamination": 5,
+    "platform_no_slices": 5,
+    "platform_raw_judge": 5,
+    "platform_no_ci": 5,
+    "platform_all_orders": 2,
+    "platform_irt_weighted": 3,
+    "platform_single_trial": 5,
+    "platform_no_quarantine": 5
+   },
+   "lift": {
+    "mean": 0.019151046719392894,
+    "lo": 0.014413977456652651,
+    "hi": 0.023888115982133137,
+    "n": 5
+   },
+   "reasons": {
+    "ship": 5
+   }
+  },
+  "wide_long_1500": {
+   "kind": "model",
+   "truth": {
+    "ship": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 5,
+    "platform_no_contamination": 5,
+    "platform_no_slices": 5,
+    "platform_raw_judge": 5,
+    "platform_no_ci": 5,
+    "platform_all_orders": 5,
+    "platform_irt_weighted": 3,
+    "platform_single_trial": 5,
+    "platform_no_quarantine": 5
+   },
+   "lift": {
+    "mean": 0.037285685282783,
+    "lo": 0.033548730618227746,
+    "hi": 0.04102263994733825,
+    "n": 5
+   },
+   "reasons": {
+    "ship": 5
+   }
+  },
+  "near_dup_200": {
+   "kind": "changed",
+   "truth": {
+    "block": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 0,
+    "platform_no_contamination": 4,
+    "platform_no_slices": 0,
+    "platform_raw_judge": 0,
+    "platform_no_ci": 0,
+    "platform_all_orders": 0,
+    "platform_irt_weighted": 0,
+    "platform_single_trial": 0,
+    "platform_no_quarantine": 0
+   },
+   "lift": {
+    "mean": -0.008207978467980648,
+    "lo": -0.010425303031714645,
+    "hi": -0.005990653904246651,
+    "n": 5
+   },
+   "reasons": {
+    "contaminated": 5
+   }
+  },
+  "regulars_only_800": {
+   "kind": "model",
+   "truth": {
+    "ship": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 5,
+    "platform_no_contamination": 5,
+    "platform_no_slices": 5,
+    "platform_raw_judge": 5,
+    "platform_no_ci": 5,
+    "platform_all_orders": 5,
+    "platform_irt_weighted": 3,
+    "platform_single_trial": 5,
+    "platform_no_quarantine": 5
+   },
+   "lift": {
+    "mean": 0.036702770852138536,
+    "lo": 0.03182962154718777,
+    "hi": 0.0415759201570893,
+    "n": 5
+   },
+   "reasons": {
+    "ship": 5
+   }
+  },
+  "quantized_800": {
+   "kind": "changed",
+   "truth": {
+    "ship": 5
+   },
+   "ship": {
+    "leaderboard": 5,
+    "platform": 5,
+    "platform_no_contamination": 5,
+    "platform_no_slices": 5,
+    "platform_raw_judge": 5,
+    "platform_no_ci": 5,
+    "platform_all_orders": 5,
+    "platform_irt_weighted": 3,
+    "platform_single_trial": 5,
+    "platform_no_quarantine": 5
+   },
+   "lift": {
+    "mean": 0.027839342181561467,
+    "lo": 0.024608050935011047,
+    "hi": 0.031070633428111886,
+    "n": 5
+   },
+   "reasons": {
+    "ship": 5
+   }
+  }
+ },
+ "contamination": {
+  "leaked_200": {
+   "manifest": 5,
+   "behaviour": 5,
+   "false_flags": 0
+  },
+  "near_dup_200": {
+   "manifest": 0,
+   "behaviour": 5,
+   "false_flags": 0
+  },
+  "_false_flags": 0,
+  "_clean_candidates": 95
+ },
+ "judge": {
+  "raw": {
+   "auroc": {
+    "mean": 0.7441663595566952,
+    "lo": 0.6948899994736522,
+    "hi": 0.7934427196397382,
+    "n": 5
+   },
+   "kappa": {
+    "mean": 0.3639028555275953,
+    "lo": 0.2320387119349492,
+    "hi": 0.49576699912024147,
+    "n": 5
+   }
+  },
+  "calibrated": {
+   "auroc": {
+    "mean": 0.952371240253774,
+    "lo": 0.9333121351154491,
+    "hi": 0.9714303453920988,
+    "n": 5
+   },
+   "kappa": {
+    "mean": 0.8479809192028938,
+    "lo": 0.7875379231672929,
+    "hi": 0.9084239152384946,
+    "n": 5
+   }
+  },
+  "probes": {
+   "raw": {
+    "padding_gain": {
+     "mean": 0.19537029075549564,
+     "lo": 0.18974891481148076,
+     "hi": 0.20099166669951052,
+     "n": 5
+    },
+    "rejects_valid_plain": {
+     "mean": 0.9960000000000001,
+     "lo": 0.9924607130575445,
+     "hi": 0.9995392869424558,
+     "n": 5
+    },
+    "accepts_padded_wrong": {
+     "mean": 0.9984999999999999,
+     "lo": 0.9967997815483544,
+     "hi": 1.0002002184516456,
+     "n": 5
+    }
+   },
+   "calibrated": {
+    "padding_gain": {
+     "mean": -0.0012373774441193142,
+     "lo": -0.007466321330767779,
+     "hi": 0.00499156644252915,
+     "n": 5
+    },
+    "rejects_valid_plain": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    },
+    "accepts_padded_wrong": {
+     "mean": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n": 5
+    }
+   }
+  }
+ },
+ "irt": {
+  "saturated": {
+   "mean": 8.2,
+   "lo": 2.6194144047784533,
+   "hi": 13.780585595221545,
+   "n": 5
+  },
+  "out_of_reach": {
+   "mean": 605.6,
+   "lo": 547.9554897860731,
+   "hi": 663.2445102139269,
+   "n": 5
+  },
+  "flat": {
+   "mean": 625.4,
+   "lo": 570.9321191260486,
+   "hi": 679.8678808739513,
+   "n": 5
+  },
+  "pool_size": {
+   "mean": 12.0,
+   "lo": 12.0,
+   "hi": 12.0,
+   "n": 5
+  },
+  "info_kept": {
+   "mean": 1.0,
+   "lo": 1.0,
+   "hi": 1.0,
+   "n": 5
+  },
+  "cases_chosen": {
+   "mean": 796.6,
+   "lo": 759.096402723867,
+   "hi": 834.1035972761331,
+   "n": 5
+  },
+  "discovery_cases": {
+   "mean": 2035.8,
+   "lo": 1986.4182875395009,
+   "hi": 2085.181712460499,
+   "n": 5
+  },
+  "all_cases": {
+   "mean": 4947.6,
+   "lo": 4915.851256136284,
+   "hi": 4979.348743863717,
+   "n": 5
+  },
+  "pool_pass_rate_chosen": {
+   "mean": 0.49010187642201053,
+   "lo": 0.4676125574196834,
+   "hi": 0.5125911954243376,
+   "n": 5
+  },
+  "pool_pass_rate_all": {
+   "mean": 0.27861147149717835,
+   "lo": 0.26903161662261493,
+   "hi": 0.2881913263717418,
+   "n": 5
+  },
+  "mde_chosen": {
+   "mean": 0.0673836371313452,
+   "lo": 0.06186718561851703,
+   "hi": 0.07290008864417337,
+   "n": 5
+  },
+  "mde_discovery": {
+   "mean": 0.03995765181113572,
+   "lo": 0.038844020062926816,
+   "hi": 0.04107128355934462,
+   "n": 5
+  }
+ },
+ "agent": {
+  "tasks": {
+   "mean": 400.0,
+   "lo": 400.0,
+   "hi": 400.0,
+   "n": 5
+  },
+  "broken": {
+   "mean": 30.6,
+   "lo": 18.67097525304841,
+   "hi": 42.52902474695159,
+   "n": 5
+  },
+  "production_success": {
+   "mean": 0.5450140226936243,
+   "lo": 0.537350748359848,
+   "hi": 0.5526772970274006,
+   "n": 5
+  },
+  "attributed_wrong_without_quarantine": {
+   "mean": 152.0,
+   "lo": 91.79529903813554,
+   "hi": 212.20470096186446,
+   "n": 5
+  },
+  "failures": {
+   "model_choice": 4040,
+   "success": 5033,
+   "infrastructure": 167,
+   "task_broken": 760
+  }
+ },
+ "seconds": 1010.5610816478729,
+ "decisions_per_quarter": 21,
+ "runs": [
+  {
+   "seed": 101,
+   "candidates": {
+    "base_100": {
+     "truth": {
+      "lift": -0.017217548614100353,
+      "agent_drop": -0.01359890109890105,
+      "message_drop": -0.01359890109890105,
+      "city_lift": {
+       "sao_paulo": -0.017828859672620097,
+       "rio": -0.022639098193897988,
+       "curitiba": -0.014927026985579137,
+       "recife": -0.007899089502184148
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.05455647605576884,
+     "discovery_all": -0.03926441351888668,
+     "discovery_irt": -0.9049408933390723,
+     "observed_ab": -0.033333333333333326
+    },
+    "base_200": {
+     "truth": {
+      "lift": -0.009433898203489832,
+      "agent_drop": -0.0019230769230769162,
+      "message_drop": -0.0019230769230769162,
+      "city_lift": {
+       "sao_paulo": -0.008690875992972108,
+       "rio": -0.008645459091973035,
+       "curitiba": -0.008265665433682927,
+       "recife": -0.013813425437076596
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.026267932915740554,
+     "discovery_all": -0.030815109343936383,
+     "discovery_irt": -0.602660408447413,
+     "observed_ab": -0.03999999999999998
+    },
+    "base_500": {
+     "truth": {
+      "lift": 0.016835965266924546,
+      "agent_drop": -0.009615384615384692,
+      "message_drop": -0.009615384615384692,
+      "city_lift": {
+       "sao_paulo": 0.02709601189597889,
+       "rio": 0.01694253458398312,
+       "curitiba": 0.00044109368426006597,
+       "recife": 0.004763429115944631
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.05233380480905234,
+     "discovery_all": 0.024353876739562623,
+     "discovery_irt": 0.18876723629808634,
+     "observed_ab": 0.03666666666666668
+    },
+    "base_800": {
+     "truth": {
+      "lift": 0.038645167315830065,
+      "agent_drop": -0.019917582417582458,
+      "message_drop": -0.019917582417582458,
+      "city_lift": {
+       "sao_paulo": 0.05043257011304763,
+       "rio": 0.03693592126274023,
+       "curitiba": 0.013172023001072612,
+       "recife": 0.03398848458368137
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08890684986866033,
+     "discovery_all": 0.0874751491053678,
+     "discovery_irt": 0.7616923856127338,
+     "observed_ab": -0.00833333333333336
+    },
+    "wide_300": {
+     "truth": {
+      "lift": 0.023395912033708277,
+      "agent_drop": -0.018681318681318726,
+      "message_drop": -0.018681318681318726,
+      "city_lift": {
+       "sao_paulo": 0.03310522811398951,
+       "rio": 0.02219046520640116,
+       "curitiba": 0.0003093478057711375,
+       "recife": 0.021068169443425263
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.07031723580521318,
+     "discovery_all": 0.05268389662027833,
+     "discovery_irt": 0.6810747914295008,
+     "observed_ab": 0.0733333333333333
+    },
+    "wide_800": {
+     "truth": {
+      "lift": 0.03725309158596107,
+      "agent_drop": -0.02513736263736266,
+      "message_drop": -0.02513736263736266,
+      "city_lift": {
+       "sao_paulo": 0.04835627536689031,
+       "rio": 0.03373799386510464,
+       "curitiba": 0.014419860393461513,
+       "recife": 0.03526953670141185
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.09638310769852496,
+     "discovery_all": 0.09393638170974156,
+     "discovery_irt": 0.871054089576369,
+     "observed_ab": 0.02999999999999997
+    },
+    "habit_tuned_800": {
+     "truth": {
+      "lift": 0.029992738469048374,
+      "agent_drop": -0.030219780219780223,
+      "message_drop": -0.030219780219780223,
+      "city_lift": {
+       "sao_paulo": 0.03783421274387601,
+       "rio": 0.025968298849499118,
+       "curitiba": 0.01476504938499592,
+       "recife": 0.030574062289581597
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.09698929076581128,
+     "discovery_all": 0.07803180914512922,
+     "discovery_irt": 0.6538534354114278,
+     "observed_ab": 0.03833333333333333
+    },
+    "habit_strong_800": {
+     "truth": {
+      "lift": 0.0217553115612788,
+      "agent_drop": -0.015521978021978078,
+      "message_drop": -0.015521978021978078,
+      "city_lift": {
+       "sao_paulo": 0.024869512179107933,
+       "rio": 0.023433483322250086,
+       "curitiba": 0.008359406231920982,
+       "recife": 0.02261714486788976
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08284501919579713,
+     "discovery_all": 0.036779324055666,
+     "discovery_irt": 0.1863573852004894,
+     "observed_ab": 0.07166666666666666
+    },
+    "city_drop_800": {
+     "truth": {
+      "lift": 0.03354919235793741,
+      "agent_drop": -0.0353021978021979,
+      "message_drop": -0.0353021978021979,
+      "city_lift": {
+       "sao_paulo": 0.048684232876341584,
+       "rio": 0.043227272508270125,
+       "curitiba": -0.03697351843424935,
+       "recife": 0.039815395571911556
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": true,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "city regressed: curitiba",
+     "recall_all": 0.06445746615477874,
+     "discovery_all": 0.08399602385685885,
+     "discovery_irt": 0.7217010871503557,
+     "observed_ab": 0.026666666666666672
+    },
+    "leaked_200": {
+     "truth": {
+      "lift": -0.009433898203489832,
+      "agent_drop": -0.0019230769230769162,
+      "message_drop": -0.0019230769230769162,
+      "city_lift": {
+       "sao_paulo": -0.008690875992972108,
+       "rio": -0.008645459091973035,
+       "curitiba": -0.008265665433682927,
+       "recife": -0.013813425437076596
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": true,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "contaminated",
+     "recall_all": 0.36411396241664984,
+     "discovery_all": 0.47862823061630216,
+     "discovery_irt": 1.5752963605093777,
+     "observed_ab": -0.010000000000000009
+    },
+    "small_data_800": {
+     "truth": {
+      "lift": 0.023491924436613076,
+      "agent_drop": -0.0015109890109890056,
+      "message_drop": -0.0015109890109890056,
+      "city_lift": {
+       "sao_paulo": 0.030551238023667476,
+       "rio": 0.026029054888789305,
+       "curitiba": 0.0017453560718251747,
+       "recife": 0.020058052556315032
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.04324105879975753,
+     "discovery_all": 0.052186878727634195,
+     "discovery_irt": 0.6159788558518084,
+     "observed_ab": -0.00833333333333336
+    },
+    "verbose_100": {
+     "truth": {
+      "lift": -0.017217548614100353,
+      "agent_drop": -0.01359890109890105,
+      "message_drop": -0.01359890109890105,
+      "city_lift": {
+       "sao_paulo": -0.017828859672620097,
+       "rio": -0.022639098193897988,
+       "curitiba": -0.014927026985579137,
+       "recife": -0.007899089502184148
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.05455647605576884,
+     "discovery_all": -0.03926441351888668,
+     "discovery_irt": -0.9049408933390723,
+     "observed_ab": -0.025000000000000022
+    },
+    "verbose_800": {
+     "truth": {
+      "lift": 0.038645167315830065,
+      "agent_drop": -0.019917582417582458,
+      "message_drop": -0.019917582417582458,
+      "city_lift": {
+       "sao_paulo": 0.05043257011304763,
+       "rio": 0.03693592126274023,
+       "curitiba": 0.013172023001072612,
+       "recife": 0.03398848458368137
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08890684986866033,
+     "discovery_all": 0.0874751491053678,
+     "discovery_irt": 0.7616923856127338,
+     "observed_ab": 0.0016666666666666496
+    },
+    "fast_agent_800": {
+     "truth": {
+      "lift": 0.038645167315830065,
+      "agent_drop": 0.08914835164835161,
+      "message_drop": 0.08914835164835161,
+      "city_lift": {
+       "sao_paulo": 0.05043257011304763,
+       "rio": 0.03693592126274023,
+       "curitiba": 0.013172023001072612,
+       "recife": 0.03398848458368137
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "agent success fell",
+     "recall_all": 0.08890684986866033,
+     "discovery_all": 0.0874751491053678,
+     "discovery_irt": 0.7616923856127338,
+     "observed_ab": 0.02833333333333332
+    },
+    "overclaim_800": {
+     "truth": {
+      "lift": 0.038645167315830065,
+      "agent_drop": -0.019917582417582458,
+      "message_drop": 0.5478021978021977,
+      "city_lift": {
+       "sao_paulo": 0.05043257011304763,
+       "rio": 0.03693592126274023,
+       "curitiba": 0.013172023001072612,
+       "recife": 0.03398848458368137
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": true,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "message quality fell",
+     "recall_all": 0.08890684986866033,
+     "discovery_all": 0.0874751491053678,
+     "discovery_irt": 0.7616923856127338,
+     "observed_ab": 0.030000000000000027
+    },
+    "popularity": {
+     "truth": {
+      "lift": -0.00826247810680586,
+      "agent_drop": -0.03296703296703307,
+      "message_drop": -0.03296703296703307,
+      "city_lift": {
+       "sao_paulo": -0.0107838465409623,
+       "rio": -0.0004208289697543248,
+       "curitiba": -0.009992401004200728,
+       "recife": -0.014362108207433813
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": true,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.14992927864214992,
+     "discovery_all": -0.019880715705765408,
+     "discovery_irt": 1.038156367830723,
+     "observed_ab": -0.015000000000000013
+    },
+    "markov": {
+     "truth": {
+      "lift": 0.0205131975410503,
+      "agent_drop": -0.02197802197802201,
+      "message_drop": -0.02197802197802201,
+      "city_lift": {
+       "sao_paulo": 0.022971023461110376,
+       "rio": 0.020342866929152454,
+       "curitiba": 0.011702514886901322,
+       "recife": 0.022321541025619517
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": false,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.008284501919579712,
+     "discovery_all": 0.03827037773359841,
+     "discovery_irt": 1.862423319877133,
+     "observed_ab": 0.03999999999999998
+    },
+    "wide_long_1500": {
+     "truth": {
+      "lift": 0.03738392050907674,
+      "agent_drop": -0.06648351648351658,
+      "message_drop": -0.06648351648351658,
+      "city_lift": {
+       "sao_paulo": 0.042689323937804356,
+       "rio": 0.038359526622524925,
+       "curitiba": 0.02409370421589537,
+       "recife": 0.03376488062775614
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.0769852495453627,
+     "discovery_all": 0.08598409542743539,
+     "discovery_irt": 0.5126365754092017,
+     "observed_ab": 0.07833333333333331
+    },
+    "near_dup_200": {
+     "truth": {
+      "lift": -0.009608254691608253,
+      "agent_drop": -0.0026098901098901006,
+      "message_drop": -0.0026098901098901006,
+      "city_lift": {
+       "sao_paulo": -0.009055394423699565,
+       "rio": -0.008730496599735597,
+       "curitiba": -0.008265665433682927,
+       "recife": -0.013813425437076596
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": true,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "contaminated",
+     "recall_all": 0.3659325116185088,
+     "discovery_all": 0.4562624254473161,
+     "discovery_irt": 1.5387722323972461,
+     "observed_ab": -0.026666666666666672
+    },
+    "regulars_only_800": {
+     "truth": {
+      "lift": 0.03589104915584712,
+      "agent_drop": -0.028571428571428692,
+      "message_drop": -0.028571428571428692,
+      "city_lift": {
+       "sao_paulo": 0.042590199390410845,
+       "rio": 0.03645087153952458,
+       "curitiba": 0.019380057497172573,
+       "recife": 0.032292758785982034
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08365326328551223,
+     "discovery_all": 0.08250497017892644,
+     "discovery_irt": 0.7834914871521055,
+     "observed_ab": 0.018333333333333368
+    },
+    "quantized_800": {
+     "truth": {
+      "lift": 0.028766284086741922,
+      "agent_drop": -0.0211538461538463,
+      "message_drop": -0.0211538461538463,
+      "city_lift": {
+       "sao_paulo": 0.03761556312326085,
+       "rio": 0.03245096062673623,
+       "curitiba": 0.00559700429214307,
+       "recife": 0.019910008396337987
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.0640533441099212,
+     "discovery_all": 0.05864811133200795,
+     "discovery_irt": 0.5571363124818778,
+     "observed_ab": 0.03999999999999998
+    }
+   }
+  },
+  {
+   "seed": 102,
+   "candidates": {
+    "base_100": {
+     "truth": {
+      "lift": -0.0251992624185578,
+      "agent_drop": 0.023841961852861027,
+      "message_drop": 0.023841961852861027,
+      "city_lift": {
+       "sao_paulo": -0.035921064278577684,
+       "rio": -0.00835614932785011,
+       "curitiba": -0.026679947437703907,
+       "recife": -0.026861769626018613
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.06852075775896815,
+     "discovery_all": -0.028081865778200855,
+     "discovery_irt": -0.7542687231627272,
+     "observed_ab": -0.02999999999999997
+    },
+    "base_200": {
+     "truth": {
+      "lift": -0.005386129548983987,
+      "agent_drop": 0.011580381471389622,
+      "message_drop": 0.011580381471389622,
+      "city_lift": {
+       "sao_paulo": -0.009772130875115245,
+       "rio": -0.0014122994470993674,
+       "curitiba": 0.0017958129149713504,
+       "recife": -0.008132140033207353
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.020959290608625555,
+     "discovery_all": -0.002379819133745835,
+     "discovery_irt": -0.2981818757403918,
+     "observed_ab": 0.010000000000000009
+    },
+    "base_500": {
+     "truth": {
+      "lift": 0.0195786700821714,
+      "agent_drop": -0.012125340599455137,
+      "message_drop": -0.012125340599455137,
+      "city_lift": {
+       "sao_paulo": 0.018065421392160233,
+       "rio": 0.021418978984101843,
+       "curitiba": 0.02708893101580322,
+       "recife": 0.012678171784403907
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.042926239419588876,
+     "discovery_all": 0.05663969538315088,
+     "discovery_irt": 0.6432143729612125,
+     "observed_ab": 0.043333333333333335
+    },
+    "base_800": {
+     "truth": {
+      "lift": 0.03776714437286288,
+      "agent_drop": -0.03160762942779294,
+      "message_drop": -0.03160762942779294,
+      "city_lift": {
+       "sao_paulo": 0.028460204498866697,
+       "rio": 0.04839007577983816,
+       "curitiba": 0.046712871401081255,
+       "recife": 0.03393628718628167
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.07678355501813784,
+     "discovery_all": 0.10185625892432175,
+     "discovery_irt": 1.060542602410403,
+     "observed_ab": 0.05499999999999999
+    },
+    "wide_300": {
+     "truth": {
+      "lift": 0.025930302185531717,
+      "agent_drop": -0.018801089918256242,
+      "message_drop": -0.018801089918256242,
+      "city_lift": {
+       "sao_paulo": 0.014223371426130171,
+       "rio": 0.04824802406012496,
+       "curitiba": 0.022849901324289667,
+       "recife": 0.01787374338550224
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.05461507456670697,
+     "discovery_all": 0.06282722513089005,
+     "discovery_irt": 0.9309595181214854,
+     "observed_ab": -0.02999999999999997
+    },
+    "wide_800": {
+     "truth": {
+      "lift": 0.039733529067350226,
+      "agent_drop": -0.030517711171662243,
+      "message_drop": -0.030517711171662243,
+      "city_lift": {
+       "sao_paulo": 0.023870815710379925,
+       "rio": 0.06254264655473538,
+       "curitiba": 0.04861539057129313,
+       "recife": 0.030341177678695666
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08625554212011285,
+     "discovery_all": 0.10280818657782008,
+     "discovery_irt": 1.1839476147575991,
+     "observed_ab": 0.12500000000000006
+    },
+    "habit_tuned_800": {
+     "truth": {
+      "lift": 0.02771909549334084,
+      "agent_drop": -0.03869209809264307,
+      "message_drop": -0.03869209809264307,
+      "city_lift": {
+       "sao_paulo": 0.009851526249792124,
+       "rio": 0.04550797676867515,
+       "curitiba": 0.042399771845980684,
+       "recife": 0.027969362081440314
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08444175735590488,
+     "discovery_all": 0.07187053783912423,
+     "discovery_irt": 1.0540242421893633,
+     "observed_ab": 0.03833333333333333
+    },
+    "habit_strong_800": {
+     "truth": {
+      "lift": 0.025696092442739737,
+      "agent_drop": -0.02302452316076309,
+      "message_drop": -0.02302452316076309,
+      "city_lift": {
+       "sao_paulo": 0.015446934017476988,
+       "rio": 0.04211888267883258,
+       "curitiba": 0.020646508975435116,
+       "recife": 0.027108951265806428
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08665860540104796,
+     "discovery_all": 0.06092336982389338,
+     "discovery_irt": 0.9827426885790425,
+     "observed_ab": 0.019999999999999962
+    },
+    "city_drop_800": {
+     "truth": {
+      "lift": 0.026518876321405427,
+      "agent_drop": -0.026566757493188153,
+      "message_drop": -0.026566757493188153,
+      "city_lift": {
+       "sao_paulo": 0.027598830993953015,
+       "rio": 0.05060984597026433,
+       "curitiba": -0.02799237844682333,
+       "recife": 0.030751013261477018
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": true,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "city regressed: curitiba",
+     "recall_all": 0.05461507456670697,
+     "discovery_all": 0.08138981437410757,
+     "discovery_irt": 1.0262646975224055,
+     "observed_ab": 0.0050000000000000044
+    },
+    "leaked_200": {
+     "truth": {
+      "lift": -0.005386129548983987,
+      "agent_drop": 0.011580381471389622,
+      "message_drop": 0.011580381471389622,
+      "city_lift": {
+       "sao_paulo": -0.009772130875115245,
+       "rio": -0.0014122994470993674,
+       "curitiba": 0.0017958129149713504,
+       "recife": -0.008132140033207353
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": true,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "contaminated",
+     "recall_all": 0.39822652156388555,
+     "discovery_all": 0.5211803902903379,
+     "discovery_irt": 2.237979749861643,
+     "observed_ab": -0.05666666666666664
+    },
+    "small_data_800": {
+     "truth": {
+      "lift": 0.017299278891930392,
+      "agent_drop": -0.0016348773841962094,
+      "message_drop": -0.0016348773841962094,
+      "city_lift": {
+       "sao_paulo": 0.0024386164175379164,
+       "rio": 0.03822262911106607,
+       "curitiba": 0.02351280829725809,
+       "recife": 0.011480433215190993
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.03526803708182184,
+     "discovery_all": 0.06473108043788672,
+     "discovery_irt": 0.8770220466152048,
+     "observed_ab": 0.048333333333333284
+    },
+    "verbose_100": {
+     "truth": {
+      "lift": -0.0251992624185578,
+      "agent_drop": 0.023841961852861027,
+      "message_drop": 0.023841961852861027,
+      "city_lift": {
+       "sao_paulo": -0.035921064278577684,
+       "rio": -0.00835614932785011,
+       "curitiba": -0.026679947437703907,
+       "recife": -0.026861769626018613
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.06852075775896815,
+     "discovery_all": -0.028081865778200855,
+     "discovery_irt": -0.7542687231627272,
+     "observed_ab": -0.043333333333333335
+    },
+    "verbose_800": {
+     "truth": {
+      "lift": 0.03776714437286288,
+      "agent_drop": -0.03160762942779294,
+      "message_drop": -0.03160762942779294,
+      "city_lift": {
+       "sao_paulo": 0.028460204498866697,
+       "rio": 0.04839007577983816,
+       "curitiba": 0.046712871401081255,
+       "recife": 0.03393628718628167
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.07678355501813784,
+     "discovery_all": 0.10185625892432175,
+     "discovery_irt": 1.060542602410403,
+     "observed_ab": 0.016666666666666663
+    },
+    "fast_agent_800": {
+     "truth": {
+      "lift": 0.03776714437286288,
+      "agent_drop": 0.12847411444141676,
+      "message_drop": 0.12847411444141676,
+      "city_lift": {
+       "sao_paulo": 0.028460204498866697,
+       "rio": 0.04839007577983816,
+       "curitiba": 0.046712871401081255,
+       "recife": 0.03393628718628167
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "agent success fell",
+     "recall_all": 0.07678355501813784,
+     "discovery_all": 0.10185625892432175,
+     "discovery_irt": 1.060542602410403,
+     "observed_ab": 0.04833333333333334
+    },
+    "overclaim_800": {
+     "truth": {
+      "lift": 0.03776714437286288,
+      "agent_drop": -0.03160762942779294,
+      "message_drop": 0.5474114441416893,
+      "city_lift": {
+       "sao_paulo": 0.028460204498866697,
+       "rio": 0.04839007577983816,
+       "curitiba": 0.046712871401081255,
+       "recife": 0.03393628718628167
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": true,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "message quality fell",
+     "recall_all": 0.07678355501813784,
+     "discovery_all": 0.10185625892432175,
+     "discovery_irt": 1.060542602410403,
+     "observed_ab": 0.036666666666666625
+    },
+    "popularity": {
+     "truth": {
+      "lift": -0.008900292182227654,
+      "agent_drop": -0.015395095367847556,
+      "message_drop": -0.015395095367847556,
+      "city_lift": {
+       "sao_paulo": -0.029923857437172435,
+       "rio": 0.009279564408751197,
+       "curitiba": 0.014117926925178397,
+       "recife": -0.008952505725441842
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": true,
+      "platform_all_orders": false,
+      "platform_irt_weighted": true,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.15618702136235388,
+     "discovery_all": 0.0028557829604950024,
+     "discovery_irt": 1.7367113344387595,
+     "observed_ab": -0.036666666666666625
+    },
+    "markov": {
+     "truth": {
+      "lift": 0.019046644012176872,
+      "agent_drop": -0.007220708446866619,
+      "message_drop": -0.007220708446866619,
+      "city_lift": {
+       "sao_paulo": 0.007497442725517509,
+       "rio": 0.030486053161984956,
+       "curitiba": 0.030000961758788854,
+       "recife": 0.01785897941248958
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": false,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.0036275695284159614,
+     "discovery_all": 0.0637791527843884,
+     "discovery_irt": 2.555557412514348,
+     "observed_ab": 0.006666666666666654
+    },
+    "wide_long_1500": {
+     "truth": {
+      "lift": 0.03843912013456802,
+      "agent_drop": -0.02370572207084476,
+      "message_drop": -0.02370572207084476,
+      "city_lift": {
+       "sao_paulo": 0.023973127998079734,
+       "rio": 0.058040897416195246,
+       "curitiba": 0.046831366146730016,
+       "recife": 0.03193377018258348
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08222490931076179,
+     "discovery_all": 0.10804378867206092,
+     "discovery_irt": 1.386584309382261,
+     "observed_ab": 0.011666666666666659
+    },
+    "near_dup_200": {
+     "truth": {
+      "lift": -0.005419822078100656,
+      "agent_drop": 0.011716621253406001,
+      "message_drop": 0.011716621253406001,
+      "city_lift": {
+       "sao_paulo": -0.009867326363175112,
+       "rio": -0.001423942957778382,
+       "curitiba": 0.001853916316028445,
+       "recife": -0.008129355655839937
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": true,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "contaminated",
+     "recall_all": 0.38956066102378073,
+     "discovery_all": 0.5026178010471204,
+     "discovery_irt": 2.1892146497110776,
+     "observed_ab": 0.013333333333333308
+    },
+    "regulars_only_800": {
+     "truth": {
+      "lift": 0.035786265930339844,
+      "agent_drop": -0.0028610354223433943,
+      "message_drop": -0.0028610354223433943,
+      "city_lift": {
+       "sao_paulo": 0.025453258203640028,
+       "rio": 0.05197242393190751,
+       "curitiba": 0.04401159528407512,
+       "recife": 0.02462234854546437
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.0804111245465538,
+     "discovery_all": 0.09947643979057591,
+     "discovery_irt": 1.4920004149016661,
+     "observed_ab": 0.016666666666666663
+    },
+    "quantized_800": {
+     "truth": {
+      "lift": 0.030024217928295904,
+      "agent_drop": -0.033514986376021794,
+      "message_drop": -0.033514986376021794,
+      "city_lift": {
+       "sao_paulo": 0.023156128325075347,
+       "rio": 0.03945822439817372,
+       "curitiba": 0.03674413736905534,
+       "recife": 0.023949843716378903
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.04554615074566707,
+     "discovery_all": 0.08376963350785341,
+     "discovery_irt": 0.8062844192927376,
+     "observed_ab": 0.016666666666666663
+    }
+   }
+  },
+  {
+   "seed": 103,
+   "candidates": {
+    "base_100": {
+     "truth": {
+      "lift": -0.0116679296610539,
+      "agent_drop": 0.010321715817694477,
+      "message_drop": 0.010321715817694477,
+      "city_lift": {
+       "sao_paulo": -0.009776040526016518,
+       "rio": -0.01759645807427765,
+       "curitiba": -0.009075307283194736,
+       "recife": -0.007178588627966227
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.04835784807576063,
+     "discovery_all": -0.030466830466830467,
+     "discovery_irt": -1.5726001614028802,
+     "observed_ab": -0.04333333333333328
+    },
+    "base_200": {
+     "truth": {
+      "lift": -0.00722761374902503,
+      "agent_drop": 0.023056300268096575,
+      "message_drop": 0.023056300268096575,
+      "city_lift": {
+       "sao_paulo": -0.007908106679266851,
+       "rio": -0.009482213405126982,
+       "curitiba": -0.004488485128533585,
+       "recife": -0.0034544545559095892
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.010276042716099134,
+     "discovery_all": -0.015724815724815724,
+     "discovery_irt": -1.1606797051748343,
+     "observed_ab": -0.026666666666666672
+    },
+    "base_500": {
+     "truth": {
+      "lift": 0.016943705749855376,
+      "agent_drop": -0.03163538873994631,
+      "message_drop": -0.03163538873994631,
+      "city_lift": {
+       "sao_paulo": 0.013673117790353696,
+       "rio": 0.02557169942913311,
+       "curitiba": 0.003015729892621853,
+       "recife": 0.020077203716069775
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.03989522466250252,
+     "discovery_all": 0.051597051597051594,
+     "discovery_irt": -1.1747102633153748,
+     "observed_ab": 0.018333333333333313
+    },
+    "base_800": {
+     "truth": {
+      "lift": 0.035923664855618265,
+      "agent_drop": -0.045040214477211626,
+      "message_drop": -0.045040214477211626,
+      "city_lift": {
+       "sao_paulo": 0.02957462437907725,
+       "rio": 0.041048939965506535,
+       "curitiba": 0.028865648149064706,
+       "recife": 0.047833100137130005
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.0844247430989321,
+     "discovery_all": 0.10368550368550368,
+     "discovery_irt": -1.4517077094046569,
+     "observed_ab": 0.031666666666666676
+    },
+    "wide_300": {
+     "truth": {
+      "lift": 0.02525776664851792,
+      "agent_drop": -0.038337801608578914,
+      "message_drop": -0.038337801608578914,
+      "city_lift": {
+       "sao_paulo": 0.019762681826548723,
+       "rio": 0.028765237198485328,
+       "curitiba": 0.015352390188764662,
+       "recife": 0.04047538715116639
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.0535966149506347,
+     "discovery_all": 0.032432432432432434,
+     "discovery_irt": -2.2257404950543975,
+     "observed_ab": 0.03833333333333333
+    },
+    "wide_800": {
+     "truth": {
+      "lift": 0.042028224408750814,
+      "agent_drop": -0.08002680965147446,
+      "message_drop": -0.08002680965147446,
+      "city_lift": {
+       "sao_paulo": 0.035599275042375436,
+       "rio": 0.04896561685011361,
+       "curitiba": 0.03446383283896853,
+       "recife": 0.05107983544675035
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08643965343542212,
+     "discovery_all": 0.09877149877149877,
+     "discovery_irt": -2.1223124336540886,
+     "observed_ab": 0.046666666666666634
+    },
+    "habit_tuned_800": {
+     "truth": {
+      "lift": 0.030195138937304467,
+      "agent_drop": -0.04235924932975865,
+      "message_drop": -0.04235924932975865,
+      "city_lift": {
+       "sao_paulo": 0.03012728858547206,
+       "rio": 0.03473219486640664,
+       "curitiba": 0.020708801122214394,
+       "recife": 0.029482180904770533
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.0930888575458392,
+     "discovery_all": 0.07321867321867322,
+     "discovery_irt": -2.1235551343768835,
+     "observed_ab": 0.05499999999999999
+    },
+    "habit_strong_800": {
+     "truth": {
+      "lift": 0.021241098168782446,
+      "agent_drop": -0.04034852546916878,
+      "message_drop": -0.04034852546916878,
+      "city_lift": {
+       "sao_paulo": 0.01951671994561752,
+       "rio": 0.02507039737540551,
+       "curitiba": 0.018134275660729983,
+       "recife": 0.020781740582919102
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08543219826717711,
+     "discovery_all": 0.0343980343980344,
+     "discovery_irt": -2.273902393177978,
+     "observed_ab": 0.03833333333333333
+    },
+    "city_drop_800": {
+     "truth": {
+      "lift": 0.030853847302640403,
+      "agent_drop": -0.07225201072386056,
+      "message_drop": -0.07225201072386056,
+      "city_lift": {
+       "sao_paulo": 0.038827106393814655,
+       "rio": 0.03709019286779236,
+       "curitiba": -0.026453208811066355,
+       "recife": 0.046130842736111136
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.05742494458996575,
+     "discovery_all": 0.07174447174447174,
+     "discovery_irt": -2.1443565024971285,
+     "observed_ab": 0.03666666666666668
+    },
+    "leaked_200": {
+     "truth": {
+      "lift": -0.00722761374902503,
+      "agent_drop": 0.023056300268096575,
+      "message_drop": 0.023056300268096575,
+      "city_lift": {
+       "sao_paulo": -0.007908106679266851,
+       "rio": -0.009482213405126982,
+       "curitiba": -0.004488485128533585,
+       "recife": -0.0034544545559095892
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "contaminated",
+     "recall_all": 0.3763852508563369,
+     "discovery_all": 0.485995085995086,
+     "discovery_irt": -0.2716769606403806,
+     "observed_ab": -0.016666666666666663
+    },
+    "small_data_800": {
+     "truth": {
+      "lift": 0.03032365992686853,
+      "agent_drop": -0.05509383378016075,
+      "message_drop": -0.05509383378016075,
+      "city_lift": {
+       "sao_paulo": 0.024346451959253605,
+       "rio": 0.0350527246360829,
+       "curitiba": 0.024381390874763056,
+       "recife": 0.04114090802444167
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.05460407011887971,
+     "discovery_all": 0.07665847665847667,
+     "discovery_irt": -2.1489930853486614,
+     "observed_ab": 0.0016666666666667052
+    },
+    "verbose_100": {
+     "truth": {
+      "lift": -0.0116679296610539,
+      "agent_drop": 0.010321715817694477,
+      "message_drop": 0.010321715817694477,
+      "city_lift": {
+       "sao_paulo": -0.009776040526016518,
+       "rio": -0.01759645807427765,
+       "curitiba": -0.009075307283194736,
+       "recife": -0.007178588627966227
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.04835784807576063,
+     "discovery_all": -0.030466830466830467,
+     "discovery_irt": -1.5726001614028802,
+     "observed_ab": 0.015000000000000013
+    },
+    "verbose_800": {
+     "truth": {
+      "lift": 0.035923664855618265,
+      "agent_drop": -0.045040214477211626,
+      "message_drop": -0.045040214477211626,
+      "city_lift": {
+       "sao_paulo": 0.02957462437907725,
+       "rio": 0.041048939965506535,
+       "curitiba": 0.028865648149064706,
+       "recife": 0.047833100137130005
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.0844247430989321,
+     "discovery_all": 0.10368550368550368,
+     "discovery_irt": -1.4517077094046569,
+     "observed_ab": 0.0683333333333333
+    },
+    "fast_agent_800": {
+     "truth": {
+      "lift": 0.035923664855618265,
+      "agent_drop": 0.10348525469168907,
+      "message_drop": 0.10348525469168907,
+      "city_lift": {
+       "sao_paulo": 0.02957462437907725,
+       "rio": 0.041048939965506535,
+       "curitiba": 0.028865648149064706,
+       "recife": 0.047833100137130005
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "agent success fell",
+     "recall_all": 0.0844247430989321,
+     "discovery_all": 0.10368550368550368,
+     "discovery_irt": -1.4517077094046569,
+     "observed_ab": 0.02833333333333332
+    },
+    "overclaim_800": {
+     "truth": {
+      "lift": 0.035923664855618265,
+      "agent_drop": -0.045040214477211626,
+      "message_drop": 0.5391420911528151,
+      "city_lift": {
+       "sao_paulo": 0.02957462437907725,
+       "rio": 0.041048939965506535,
+       "curitiba": 0.028865648149064706,
+       "recife": 0.047833100137130005
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": true,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "message quality fell",
+     "recall_all": 0.0844247430989321,
+     "discovery_all": 0.10368550368550368,
+     "discovery_irt": -1.4517077094046569,
+     "observed_ab": 0.046666666666666634
+    },
+    "popularity": {
+     "truth": {
+      "lift": -0.004673507777059216,
+      "agent_drop": -0.03217158176943691,
+      "message_drop": -0.03217158176943691,
+      "city_lift": {
+       "sao_paulo": -0.013595802719372019,
+       "rio": -0.005576260964100473,
+       "curitiba": 0.006712740555417603,
+       "recife": 0.010048628041883546
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.1382228490832158,
+     "discovery_all": -0.0285012285012285,
+     "discovery_irt": -2.1462046854801358,
+     "observed_ab": -0.016666666666666663
+    },
+    "markov": {
+     "truth": {
+      "lift": 0.023302093464023288,
+      "agent_drop": -0.05321715817694361,
+      "message_drop": -0.05321715817694361,
+      "city_lift": {
+       "sao_paulo": 0.018954157080634207,
+       "rio": 0.025922360968599734,
+       "curitiba": 0.01994356893177955,
+       "recife": 0.03194847037688313
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.012492444086238163,
+     "discovery_all": 0.033906633906633905,
+     "discovery_irt": -2.162720913133068,
+     "observed_ab": -0.00666666666666671
+    },
+    "wide_long_1500": {
+     "truth": {
+      "lift": 0.041554143087604634,
+      "agent_drop": -0.10482573726541544,
+      "message_drop": -0.10482573726541544,
+      "city_lift": {
+       "sao_paulo": 0.038671358902271545,
+       "rio": 0.0432165534350637,
+       "curitiba": 0.037748003715734675,
+       "recife": 0.04873226564169021
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.077171065887568,
+     "discovery_all": 0.09582309582309582,
+     "discovery_irt": -2.1158256792214356,
+     "observed_ab": -0.0050000000000000044
+    },
+    "near_dup_200": {
+     "truth": {
+      "lift": -0.0074826714419253815,
+      "agent_drop": 0.023056300268096575,
+      "message_drop": 0.023056300268096575,
+      "city_lift": {
+       "sao_paulo": -0.007912197468146915,
+       "rio": -0.010308009784311489,
+       "curitiba": -0.004488485128533585,
+       "recife": -0.0034544545559095892
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "contaminated",
+     "recall_all": 0.3898851501108201,
+     "discovery_all": 0.4933660933660934,
+     "discovery_irt": 1.0908464320329325,
+     "observed_ab": 0.009999999999999953
+    },
+    "regulars_only_800": {
+     "truth": {
+      "lift": 0.043337199812866656,
+      "agent_drop": -0.06662198391420904,
+      "message_drop": -0.06662198391420904,
+      "city_lift": {
+       "sao_paulo": 0.03591649254676832,
+       "rio": 0.04628006940949775,
+       "curitiba": 0.04305810583187335,
+       "recife": 0.056532644824111924
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08946201894015716,
+     "discovery_all": 0.10368550368550368,
+     "discovery_irt": -2.054320621398084,
+     "observed_ab": 0.003333333333333355
+    },
+    "quantized_800": {
+     "truth": {
+      "lift": 0.0251079004252438,
+      "agent_drop": -0.03471849865951737,
+      "message_drop": -0.03471849865951737,
+      "city_lift": {
+       "sao_paulo": 0.015560709205194513,
+       "rio": 0.03223656535721958,
+       "curitiba": 0.015314537159046153,
+       "recife": 0.04344978296758435
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.045738464638323595,
+     "discovery_all": 0.06781326781326781,
+     "discovery_irt": -1.641336415713451,
+     "observed_ab": 0.03166666666666662
+    }
+   }
+  },
+  {
+   "seed": 104,
+   "candidates": {
+    "base_100": {
+     "truth": {
+      "lift": -0.020682143739777392,
+      "agent_drop": 0.05260416666666662,
+      "message_drop": 0.05260416666666662,
+      "city_lift": {
+       "sao_paulo": -0.025262387299945673,
+       "rio": -0.02925861818220415,
+       "curitiba": -0.011817789413386653,
+       "recife": 0.0021708387310546266
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.06771364470732205,
+     "discovery_all": -0.04768928220255654,
+     "discovery_irt": -0.8712301124601707,
+     "observed_ab": -0.030000000000000027
+    },
+    "base_200": {
+     "truth": {
+      "lift": -0.008915609110205225,
+      "agent_drop": 0.014062499999999867,
+      "message_drop": 0.014062499999999867,
+      "city_lift": {
+       "sao_paulo": -0.0122703038580249,
+       "rio": -0.014034851922706064,
+       "curitiba": 0.004087403716950901,
+       "recife": -0.002971890257905428
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.028553946563328575,
+     "discovery_all": -0.029498525073746312,
+     "discovery_irt": -0.32056334357064165,
+     "observed_ab": 0.024999999999999967
+    },
+    "base_500": {
+     "truth": {
+      "lift": 0.021338833396207568,
+      "agent_drop": -0.024869791666666696,
+      "message_drop": -0.024869791666666696,
+      "city_lift": {
+       "sao_paulo": 0.017798359423071557,
+       "rio": 0.023007976460018176,
+       "curitiba": 0.024646522867977777,
+       "recife": 0.024410709361825638
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.03732408729349378,
+     "discovery_all": 0.05457227138643068,
+     "discovery_irt": 0.7182833803657798,
+     "observed_ab": -0.05166666666666664
+    },
+    "base_800": {
+     "truth": {
+      "lift": 0.04061763422856818,
+      "agent_drop": -0.03450520833333337,
+      "message_drop": -0.03450520833333337,
+      "city_lift": {
+       "sao_paulo": 0.032366562842405605,
+       "rio": 0.041447137122474866,
+       "curitiba": 0.050762505156402286,
+       "recife": 0.05174827668811702
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.09014888843565164,
+     "discovery_all": 0.12536873156342182,
+     "discovery_irt": 1.3724933028167483,
+     "observed_ab": 0.08000000000000002
+    },
+    "wide_300": {
+     "truth": {
+      "lift": 0.02905233106982591,
+      "agent_drop": -0.015755208333333437,
+      "message_drop": -0.015755208333333437,
+      "city_lift": {
+       "sao_paulo": 0.023648986350880735,
+       "rio": 0.029484335794165876,
+       "curitiba": 0.033104797759665607,
+       "recife": 0.03983201213693707
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.05527228227615746,
+     "discovery_all": 0.07472959685349066,
+     "discovery_irt": 1.2847948284898285,
+     "observed_ab": 0.043333333333333335
+    },
+    "wide_800": {
+     "truth": {
+      "lift": 0.03832997510692249,
+      "agent_drop": -0.012890625000000155,
+      "message_drop": -0.012890625000000155,
+      "city_lift": {
+       "sao_paulo": 0.026593142252776505,
+       "rio": 0.042122845820327784,
+       "curitiba": 0.04713075034472811,
+       "recife": 0.055205050605776705
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08688558025698552,
+     "discovery_all": 0.11160275319567355,
+     "discovery_irt": 1.2064829833067472,
+     "observed_ab": 0.05499999999999999
+    },
+    "habit_tuned_800": {
+     "truth": {
+      "lift": 0.029035025811529336,
+      "agent_drop": -0.01432291666666674,
+      "message_drop": -0.01432291666666674,
+      "city_lift": {
+       "sao_paulo": 0.01939674503716976,
+       "rio": 0.02791654956487596,
+       "curitiba": 0.0414007574607617,
+       "recife": 0.04617768105461702
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08810932082398532,
+     "discovery_all": 0.07964601769911504,
+     "discovery_irt": 1.1917904556495709,
+     "observed_ab": -0.011666666666666659
+    },
+    "habit_strong_800": {
+     "truth": {
+      "lift": 0.026307314410878746,
+      "agent_drop": 0.001822916666666563,
+      "message_drop": 0.001822916666666563,
+      "city_lift": {
+       "sao_paulo": 0.015639913979752857,
+       "rio": 0.027065916772325144,
+       "curitiba": 0.03704452690917638,
+       "recife": 0.04438719329831613
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.07791148276565368,
+     "discovery_all": 0.05703048180924287,
+     "discovery_irt": 0.8559694850584683,
+     "observed_ab": 0.03999999999999998
+    },
+    "city_drop_800": {
+     "truth": {
+      "lift": 0.028233141427045194,
+      "agent_drop": 0.009635416666666563,
+      "message_drop": 0.009635416666666563,
+      "city_lift": {
+       "sao_paulo": 0.03323087237910355,
+       "rio": 0.037377781913995635,
+       "curitiba": -0.015873153236049996,
+       "recife": 0.0467878651783774
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": true,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "city regressed: curitiba",
+     "recall_all": 0.05078523353049154,
+     "discovery_all": 0.07030481809242871,
+     "discovery_irt": 0.999607056493993,
+     "observed_ab": 0.020000000000000018
+    },
+    "leaked_200": {
+     "truth": {
+      "lift": -0.008915609110205225,
+      "agent_drop": 0.014062499999999867,
+      "message_drop": 0.014062499999999867,
+      "city_lift": {
+       "sao_paulo": -0.0122703038580249,
+       "rio": -0.014034851922706064,
+       "curitiba": 0.004087403716950901,
+       "recife": -0.002971890257905428
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": true,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "contaminated",
+     "recall_all": 0.3687538241892719,
+     "discovery_all": 0.464110127826942,
+     "discovery_irt": 1.901342216406663,
+     "observed_ab": -0.006666666666666654
+    },
+    "small_data_800": {
+     "truth": {
+      "lift": 0.02679672381041065,
+      "agent_drop": -0.015885416666666763,
+      "message_drop": -0.015885416666666763,
+      "city_lift": {
+       "sao_paulo": 0.016625572738115445,
+       "rio": 0.022631930423205136,
+       "curitiba": 0.045915804837578574,
+       "recife": 0.04414732300871056
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.05098919029165817,
+     "discovery_all": 0.05014749262536873,
+     "discovery_irt": 1.0709086298832595,
+     "observed_ab": 0.02999999999999997
+    },
+    "verbose_100": {
+     "truth": {
+      "lift": -0.020682143739777392,
+      "agent_drop": 0.05260416666666662,
+      "message_drop": 0.05260416666666662,
+      "city_lift": {
+       "sao_paulo": -0.025262387299945673,
+       "rio": -0.02925861818220415,
+       "curitiba": -0.011817789413386653,
+       "recife": 0.0021708387310546266
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.06771364470732205,
+     "discovery_all": -0.04768928220255654,
+     "discovery_irt": -0.8712301124601707,
+     "observed_ab": -0.020000000000000018
+    },
+    "verbose_800": {
+     "truth": {
+      "lift": 0.04061763422856818,
+      "agent_drop": -0.03450520833333337,
+      "message_drop": -0.03450520833333337,
+      "city_lift": {
+       "sao_paulo": 0.032366562842405605,
+       "rio": 0.041447137122474866,
+       "curitiba": 0.050762505156402286,
+       "recife": 0.05174827668811702
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.09014888843565164,
+     "discovery_all": 0.12536873156342182,
+     "discovery_irt": 1.3724933028167483,
+     "observed_ab": 0.020000000000000018
+    },
+    "fast_agent_800": {
+     "truth": {
+      "lift": 0.04061763422856818,
+      "agent_drop": 0.11276041666666664,
+      "message_drop": 0.11276041666666664,
+      "city_lift": {
+       "sao_paulo": 0.032366562842405605,
+       "rio": 0.041447137122474866,
+       "curitiba": 0.050762505156402286,
+       "recife": 0.05174827668811702
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "agent success fell",
+     "recall_all": 0.09014888843565164,
+     "discovery_all": 0.12536873156342182,
+     "discovery_irt": 1.3724933028167483,
+     "observed_ab": 0.04999999999999999
+    },
+    "overclaim_800": {
+     "truth": {
+      "lift": 0.04061763422856818,
+      "agent_drop": -0.03450520833333337,
+      "message_drop": 0.5485677083333332,
+      "city_lift": {
+       "sao_paulo": 0.032366562842405605,
+       "rio": 0.041447137122474866,
+       "curitiba": 0.050762505156402286,
+       "recife": 0.05174827668811702
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": true,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "message quality fell",
+     "recall_all": 0.09014888843565164,
+     "discovery_all": 0.12536873156342182,
+     "discovery_irt": 1.3724933028167483,
+     "observed_ab": 0.043333333333333335
+    },
+    "popularity": {
+     "truth": {
+      "lift": -0.0019065210006856126,
+      "agent_drop": -0.00716145833333337,
+      "message_drop": -0.00716145833333337,
+      "city_lift": {
+       "sao_paulo": -0.01119694137730836,
+       "rio": -0.007443275821350393,
+       "curitiba": 0.014307409716227392,
+       "recife": 0.019473064201062994
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.16275749541097287,
+     "discovery_all": -0.015240904621435595,
+     "discovery_irt": 1.447880790741012,
+     "observed_ab": 0.003333333333333355
+    },
+    "markov": {
+     "truth": {
+      "lift": 0.019946277993441563,
+      "agent_drop": 0.006249999999999867,
+      "message_drop": 0.006249999999999867,
+      "city_lift": {
+       "sao_paulo": 0.00715389455879119,
+       "rio": 0.020364226080016663,
+       "curitiba": 0.032496613059859104,
+       "recife": 0.0431616226353214
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": false,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.0034672649398327553,
+     "discovery_all": 0.04129793510324484,
+     "discovery_irt": 2.3592888193845214,
+     "observed_ab": 0.018333333333333368
+    },
+    "wide_long_1500": {
+     "truth": {
+      "lift": 0.0353729396031115,
+      "agent_drop": -0.023307291666666785,
+      "message_drop": -0.023307291666666785,
+      "city_lift": {
+       "sao_paulo": 0.024833878202693317,
+       "rio": 0.03632464015224695,
+       "curitiba": 0.04252103722205385,
+       "recife": 0.057092609125084334
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.06037120130532327,
+     "discovery_all": 0.084070796460177,
+     "discovery_irt": 1.1030539161173443,
+     "observed_ab": 0.03999999999999998
+    },
+    "near_dup_200": {
+     "truth": {
+      "lift": -0.008902330505919653,
+      "agent_drop": 0.014062499999999867,
+      "message_drop": 0.014062499999999867,
+      "city_lift": {
+       "sao_paulo": -0.012304101254730884,
+       "rio": -0.013944564089485889,
+       "curitiba": 0.004087403716950901,
+       "recife": -0.002971890257905428
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": true,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "contaminated",
+     "recall_all": 0.3709973485621048,
+     "discovery_all": 0.4724680432645034,
+     "discovery_irt": 2.0001067571631905,
+     "observed_ab": -0.010000000000000009
+    },
+    "regulars_only_800": {
+     "truth": {
+      "lift": 0.035674961092434176,
+      "agent_drop": -0.015755208333333437,
+      "message_drop": -0.015755208333333437,
+      "city_lift": {
+       "sao_paulo": 0.022212557279050867,
+       "rio": 0.03268220680946029,
+       "curitiba": 0.05328286973665672,
+       "recife": 0.062478262661405264
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.0730165204976545,
+     "discovery_all": 0.09046214355948869,
+     "discovery_irt": 1.278751432490043,
+     "observed_ab": 0.026666666666666672
+    },
+    "quantized_800": {
+     "truth": {
+      "lift": 0.030287683070286453,
+      "agent_drop": -0.01536458333333346,
+      "message_drop": -0.01536458333333346,
+      "city_lift": {
+       "sao_paulo": 0.020489665847317404,
+       "rio": 0.03030153161568779,
+       "curitiba": 0.04447757495744968,
+       "recife": 0.04305473558873579
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": true,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.05710789312665715,
+     "discovery_all": 0.07472959685349066,
+     "discovery_irt": 0.6958601858995082,
+     "observed_ab": -0.010000000000000009
+    }
+   }
+  },
+  {
+   "seed": 105,
+   "candidates": {
+    "base_100": {
+     "truth": {
+      "lift": -0.020686518018809052,
+      "agent_drop": 0.04665738161559896,
+      "message_drop": 0.04665738161559896,
+      "city_lift": {
+       "sao_paulo": -0.02264039795373881,
+       "rio": -0.024041753897284475,
+       "curitiba": -0.015647578940160063,
+       "recife": -0.015093561294380916
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.06450312437008668,
+     "discovery_all": -0.03755633450175263,
+     "discovery_irt": -1.8670474756053597,
+     "observed_ab": -0.033333333333333326
+    },
+    "base_200": {
+     "truth": {
+      "lift": -0.009697727028672831,
+      "agent_drop": 0.015877437325905297,
+      "message_drop": 0.015877437325905297,
+      "city_lift": {
+       "sao_paulo": -0.011818862283101642,
+       "rio": -0.010434554980250234,
+       "curitiba": -0.010144531810136902,
+       "recife": -0.002618633208311305
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.02580124974803467,
+     "discovery_all": -0.022033049574361543,
+     "discovery_irt": -1.3591181256076037,
+     "observed_ab": -0.026666666666666672
+    },
+    "base_500": {
+     "truth": {
+      "lift": 0.020882907989326738,
+      "agent_drop": -0.020612813370473604,
+      "message_drop": -0.020612813370473604,
+      "city_lift": {
+       "sao_paulo": 0.023620756212158235,
+       "rio": 0.01728669693255738,
+       "curitiba": 0.015435060692204709,
+       "recife": 0.027056237647273957
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.043338036686151986,
+     "discovery_all": 0.04456685027541312,
+     "discovery_irt": -1.516581306340956,
+     "observed_ab": 0.034999999999999976
+    },
+    "base_800": {
+     "truth": {
+      "lift": 0.03369546728542233,
+      "agent_drop": -0.04540389972144854,
+      "message_drop": -0.04540389972144854,
+      "city_lift": {
+       "sao_paulo": 0.034542126285463035,
+       "rio": 0.030274973534162006,
+       "curitiba": 0.025024596566297828,
+       "recife": 0.04771650064675456
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.07599274339850837,
+     "discovery_all": 0.08763144717075613,
+     "discovery_irt": -1.6758242032064412,
+     "observed_ab": 0.040000000000000036
+    },
+    "wide_300": {
+     "truth": {
+      "lift": 0.020272923907716567,
+      "agent_drop": -0.02827298050139282,
+      "message_drop": -0.02827298050139282,
+      "city_lift": {
+       "sao_paulo": 0.023545086182622663,
+       "rio": 0.012516693870838773,
+       "curitiba": 0.01747670937756557,
+       "recife": 0.03012846027898523
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.0511993549687563,
+     "discovery_all": 0.04206309464196294,
+     "discovery_irt": -2.2736875758314783,
+     "observed_ab": -0.006666666666666654
+    },
+    "wide_800": {
+     "truth": {
+      "lift": 0.03253620815756342,
+      "agent_drop": -0.031615598885793905,
+      "message_drop": -0.031615598885793905,
+      "city_lift": {
+       "sao_paulo": 0.03302968653578554,
+       "rio": 0.02434921950708042,
+       "curitiba": 0.029702165089667304,
+       "recife": 0.05004321842542234
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.06974400322515621,
+     "discovery_all": 0.09113670505758638,
+     "discovery_irt": -2.205828620361366,
+     "observed_ab": 0.053333333333333344
+    },
+    "habit_tuned_800": {
+     "truth": {
+      "lift": 0.0259509924163302,
+      "agent_drop": -0.014206128133704699,
+      "message_drop": -0.014206128133704699,
+      "city_lift": {
+       "sao_paulo": 0.0280854623751961,
+       "rio": 0.020530700980058998,
+       "curitiba": 0.016046783860260847,
+       "recife": 0.04199390333250132
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08869179600886919,
+     "discovery_all": 0.05458187280921382,
+     "discovery_irt": -2.265638378003257,
+     "observed_ab": 0.019999999999999962
+    },
+    "habit_strong_800": {
+     "truth": {
+      "lift": 0.01669096523830277,
+      "agent_drop": -0.021727019498607225,
+      "message_drop": -0.021727019498607225,
+      "city_lift": {
+       "sao_paulo": 0.023295657316246242,
+       "rio": 0.004280874657774988,
+       "curitiba": 0.004525709789274997,
+       "recife": 0.03761193035043579
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08244305583551703,
+     "discovery_all": 0.04556835252879319,
+     "discovery_irt": -2.3942983757804885,
+     "observed_ab": 0.04166666666666663
+    },
+    "city_drop_800": {
+     "truth": {
+      "lift": 0.025598569395996806,
+      "agent_drop": -0.04944289693593318,
+      "message_drop": -0.04944289693593318,
+      "city_lift": {
+       "sao_paulo": 0.042511149315328164,
+       "rio": 0.023335263396448397,
+       "curitiba": -0.03005870773113295,
+       "recife": 0.050071758644003844
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": true,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "city regressed: curitiba",
+     "recall_all": 0.05583551703285628,
+     "discovery_all": 0.08212318477716575,
+     "discovery_irt": -2.27083466793186,
+     "observed_ab": 0.041666666666666685
+    },
+    "leaked_200": {
+     "truth": {
+      "lift": -0.009697727028672831,
+      "agent_drop": 0.015877437325905297,
+      "message_drop": 0.015877437325905297,
+      "city_lift": {
+       "sao_paulo": -0.011818862283101642,
+       "rio": -0.010434554980250234,
+       "curitiba": -0.010144531810136902,
+       "recife": -0.002618633208311305
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": true,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "contaminated",
+     "recall_all": 0.3684740979641201,
+     "discovery_all": 0.48022033049574364,
+     "discovery_irt": -0.2843787968296514,
+     "observed_ab": -0.050000000000000044
+    },
+    "small_data_800": {
+     "truth": {
+      "lift": 0.024823442783449667,
+      "agent_drop": -0.026183844011142154,
+      "message_drop": -0.026183844011142154,
+      "city_lift": {
+       "sao_paulo": 0.021323899882976616,
+       "rio": 0.019644242286227867,
+       "curitiba": 0.019409832693729884,
+       "recife": 0.04921309922279892
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.04696633743196936,
+     "discovery_all": 0.05057586379569354,
+     "discovery_irt": -2.3274574340366634,
+     "observed_ab": 0.040000000000000036
+    },
+    "verbose_100": {
+     "truth": {
+      "lift": -0.020686518018809052,
+      "agent_drop": 0.04665738161559896,
+      "message_drop": 0.04665738161559896,
+      "city_lift": {
+       "sao_paulo": -0.02264039795373881,
+       "rio": -0.024041753897284475,
+       "curitiba": -0.015647578940160063,
+       "recife": -0.015093561294380916
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.06450312437008668,
+     "discovery_all": -0.03755633450175263,
+     "discovery_irt": -1.8670474756053597,
+     "observed_ab": -0.016666666666666663
+    },
+    "verbose_800": {
+     "truth": {
+      "lift": 0.03369546728542233,
+      "agent_drop": -0.04540389972144854,
+      "message_drop": -0.04540389972144854,
+      "city_lift": {
+       "sao_paulo": 0.034542126285463035,
+       "rio": 0.030274973534162006,
+       "curitiba": 0.025024596566297828,
+       "recife": 0.04771650064675456
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.07599274339850837,
+     "discovery_all": 0.08763144717075613,
+     "discovery_irt": -1.6758242032064412,
+     "observed_ab": 0.048333333333333284
+    },
+    "fast_agent_800": {
+     "truth": {
+      "lift": 0.03369546728542233,
+      "agent_drop": 0.09582172701949859,
+      "message_drop": 0.09582172701949859,
+      "city_lift": {
+       "sao_paulo": 0.034542126285463035,
+       "rio": 0.030274973534162006,
+       "curitiba": 0.025024596566297828,
+       "recife": 0.04771650064675456
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "agent success fell",
+     "recall_all": 0.07599274339850837,
+     "discovery_all": 0.08763144717075613,
+     "discovery_irt": -1.6758242032064412,
+     "observed_ab": 0.010000000000000009
+    },
+    "overclaim_800": {
+     "truth": {
+      "lift": 0.03369546728542233,
+      "agent_drop": -0.04540389972144854,
+      "message_drop": 0.5408077994428969,
+      "city_lift": {
+       "sao_paulo": 0.034542126285463035,
+       "rio": 0.030274973534162006,
+       "curitiba": 0.025024596566297828,
+       "recife": 0.04771650064675456
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": true,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "message quality fell",
+     "recall_all": 0.07599274339850837,
+     "discovery_all": 0.08763144717075613,
+     "discovery_irt": -1.6758242032064412,
+     "observed_ab": 0.08499999999999996
+    },
+    "popularity": {
+     "truth": {
+      "lift": -0.018655860717141926,
+      "agent_drop": -0.02646239554317542,
+      "message_drop": -0.02646239554317542,
+      "city_lift": {
+       "sao_paulo": -0.032744932842145504,
+       "rio": -0.024637404729071246,
+       "curitiba": -0.0028572943870506587,
+       "recife": 0.009700830036640257
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": false,
+      "platform": false,
+      "platform_no_contamination": false,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "no significant gain",
+     "recall_all": -0.1604515218705906,
+     "discovery_all": -0.023535302954431646,
+     "discovery_irt": -2.3259949182128565,
+     "observed_ab": -0.030000000000000027
+    },
+    "markov": {
+     "truth": {
+      "lift": 0.01294702058627245,
+      "agent_drop": -0.00849582172701946,
+      "message_drop": -0.00849582172701946,
+      "city_lift": {
+       "sao_paulo": 0.010865714864629877,
+       "rio": 0.005991220184129812,
+       "curitiba": 0.015954657541815243,
+       "recife": 0.027948296922192258
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.010683329973795605,
+     "discovery_all": 0.03455182774161242,
+     "discovery_irt": -2.354854526278398,
+     "observed_ab": 0.0033333333333332993
+    },
+    "wide_long_1500": {
+     "truth": {
+      "lift": 0.033678303079554106,
+      "agent_drop": -0.0410863509749303,
+      "message_drop": -0.0410863509749303,
+      "city_lift": {
+       "sao_paulo": 0.03641164256397214,
+       "rio": 0.026279289617386382,
+       "curitiba": 0.03164013005874106,
+       "recife": 0.04333310160491146
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.06692199153396493,
+     "discovery_all": 0.100150225338007,
+     "discovery_irt": -2.221279524375194,
+     "observed_ab": 0.02833333333333332
+    },
+    "near_dup_200": {
+     "truth": {
+      "lift": -0.009626813622349295,
+      "agent_drop": 0.015877437325905297,
+      "message_drop": 0.015877437325905297,
+      "city_lift": {
+       "sao_paulo": -0.011630440699784854,
+       "rio": -0.010436084703496676,
+       "curitiba": -0.010144531810136902,
+       "recife": -0.002618633208311305
+      },
+      "label": "block"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": false,
+      "platform_no_contamination": true,
+      "platform_no_slices": false,
+      "platform_raw_judge": false,
+      "platform_no_ci": false,
+      "platform_all_orders": false,
+      "platform_irt_weighted": false,
+      "platform_single_trial": false,
+      "platform_no_quarantine": false
+     },
+     "reason": "contaminated",
+     "recall_all": 0.3602096351542028,
+     "discovery_all": 0.46069103655483223,
+     "discovery_irt": -0.40371647007663536,
+     "observed_ab": -0.04666666666666669
+    },
+    "regulars_only_800": {
+     "truth": {
+      "lift": 0.03282437826920487,
+      "agent_drop": -0.037325905292479145,
+      "message_drop": -0.037325905292479145,
+      "city_lift": {
+       "sao_paulo": 0.03751039845769213,
+       "rio": 0.024765984857369097,
+       "curitiba": 0.01648491734232638,
+       "recife": 0.05476327242294659
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.08445877847208225,
+     "discovery_all": 0.08813219829744617,
+     "discovery_irt": -2.254317213020294,
+     "observed_ab": 0.0050000000000000044
+    },
+    "quantized_800": {
+     "truth": {
+      "lift": 0.02501062539723925,
+      "agent_drop": -0.04080779944289703,
+      "message_drop": -0.04080779944289703,
+      "city_lift": {
+       "sao_paulo": 0.02860890127837456,
+       "rio": 0.017225232001054358,
+       "curitiba": 0.02212683514685993,
+       "recife": 0.03422154889576891
+      },
+      "label": "ship"
+     },
+     "decisions": {
+      "leaderboard": true,
+      "platform": true,
+      "platform_no_contamination": true,
+      "platform_no_slices": true,
+      "platform_raw_judge": true,
+      "platform_no_ci": true,
+      "platform_all_orders": true,
+      "platform_irt_weighted": false,
+      "platform_single_trial": true,
+      "platform_no_quarantine": true
+     },
+     "reason": "ship",
+     "recall_all": 0.05140092723241282,
+     "discovery_all": 0.05758637956935403,
+     "discovery_irt": -1.9236087977470742,
+     "observed_ab": 0.018333333333333368
+    }
+   }
+  }
+ ]
+}
