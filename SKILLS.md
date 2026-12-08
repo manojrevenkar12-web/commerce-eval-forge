@@ -36,3 +36,12 @@ Repeatable tasks in this repository.
 
 1. `forge report && cd web && npm run fixture && npm run build && npx vite preview --port 4193`.
 2. Capture `docs/screenshots/overview.png` at 1280 px wide, and one shot per section.
+
+## Publish to the Hugging Face Hub
+
+1. `forge hub build`: writes `hub_build/dataset`, `hub_build/model`, `hub_build/space` and `reports/hub.json`, then
+   `forge report` to refresh the README section.
+2. Check the cards (`hub_build/*/README.md`) and run the Space locally:
+   `cd hub_build/space && DATASET_ID=../dataset python app.py`.
+3. `hf auth login` with a write token, then `forge hub push --namespace <user>` (add `--private` to review first).
+4. A new dataset column goes in `features()` and the card in `publish.py`, with a test in `tests/test_hub.py`.

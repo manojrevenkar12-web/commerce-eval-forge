@@ -12,10 +12,10 @@ LOCK = REPORTS / "heldout.lock"
 
 
 def decision_files() -> list[Path]:
-    """The world, the platform settings, the task specs, the designs and the claims. Reporting, the service and the
-    console are not."""
+    """The world, the platform settings, the task specs, the designs and the claims. Reporting, the service, the
+    console and the Hub export (``hub/``, which only reads results and the world) are not."""
     src = ROOT / "src" / "forge"
-    skip = {"service"}
+    skip = {"service", "hub"}
     files = [p for p in sorted(src.rglob("*.py"))
              if ("lab" not in p.parts or p.name == "study.py") and p.name not in ("cli.py",)
              and not skip & set(p.parts)]

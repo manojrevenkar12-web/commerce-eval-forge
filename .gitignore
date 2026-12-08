@@ -3,6 +3,8 @@
 .ruff_cache/
 __pycache__/
 artifacts/
+hub_build/
+.venv/
 web/dist/
 web/node_modules/
 web/tsconfig.tsbuildinfo

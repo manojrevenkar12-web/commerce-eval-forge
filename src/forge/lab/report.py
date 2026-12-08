@@ -167,6 +167,35 @@ def clean_agreement(r: dict) -> dict:
             for k in ("discovery_all", "recall_all", "discovery_irt", "observed_ab")}
 
 
+def hub_section(h: dict | None) -> str:
+    """The Hub export, from reports/hub.json (written by `forge hub build`)."""
+    if not h:
+        return "_Not built yet: run `forge hub build`._"
+    c, md, pop, n = h["counts"], h["model"]["model"], h["model"]["popularity"], h["names"]
+    rows = "\n".join(f"| `{cfg}` | {v.get('dev', 0):,} | {v.get('heldout', 0):,} |" for cfg, v in c.items())
+    k = md["k"]
+    return f"""`forge hub build` packages this study for the Hugging Face Hub with `datasets` and `huggingface_hub`, and
+`forge hub push --namespace <user>` uploads it with your own token (`hf auth login`):
+
+- **Dataset `{n['dataset']}`**: the marketplace with its answer key. Every next order to predict comes with the exact
+  probability of every restaurant in the user's city, and every release candidate with the offline numbers and the
+  true online change. Built to test evaluation methods, not models.
+
+| Config | dev rows | heldout rows |
+|---|---:|---:|
+{rows}
+
+- **Model `{n['model']}`**: the production transformer (`PyTorchModelHubMixin`, safetensors) of quarter
+  {h['model']['quarter']}, scored against the truth on {md['cases']:,} test cases: recall@{k} {md['recall_at_k']:.3f}
+  (popularity {pop['recall_at_k']:.3f}, an oracle that knows the true probabilities {md['oracle_recall_at_k']:.3f}),
+  KL from the true next-order distribution {md['kl_to_truth']:.2f} nats (popularity {pop['kl_to_truth']:.2f}).
+- **Space `{n['space']}`** (Gradio): pick an offline number and see how it ranks the candidates against the truth.
+
+![The Space](docs/screenshots/space.png)
+
+The cards are generated from `reports/hub.json`; `space/` holds the Space's code."""
+
+
 def _W() -> dict:
     return yaml.safe_load((CONFIG / "world.yml").read_text(encoding="utf-8"))
 
@@ -219,7 +248,7 @@ def build() -> dict:
         "agreement_table": agreement_table(r), "judge_table": judge_table(r), "tasks_table": tasks_table(),
         "claims": claims_md(claims), "claims_held": f"{sum(x['passed'] for x in claims)} of {len(claims)}",
         "dev_vs_heldout": dev_vs_heldout(dev, held) if held else "_Held-out not run yet._",
-        "hours": num(r["seconds"] / 60, 0),
+        "hours": num(r["seconds"] / 60, 0), "hub_section": hub_section(_load("hub")),
     }
     text = (ROOT / "docs" / "README.template.md").read_text(encoding="utf-8")
     missing = sorted(set(re.findall(r"\{\{(\w+)\}\}", text)) - set(v))

@@ -103,6 +103,10 @@ The held-out quarters add candidate kinds never seen while the platform was buil
 
 {{dev_vs_heldout}}
 
+## On the Hugging Face Hub
+
+{{hub_section}}
+
 ## What is real and what is simulated
 
 | Real | Simulated |
@@ -151,6 +155,8 @@ forge dev                     # every candidate through every design on the deve
 forge report                  # README.md and web/public/data/report.json
 forge check                   # claims, task specs and the held-out lock
 forge serve                   # POST per-case results to /v1/compare
+forge hub build               # dataset, model and Space for the Hugging Face Hub, in hub_build/
+forge hub push --namespace <user>   # upload them (after `hf auth login`)
 cd web && npm ci && npm run dev
 ```
 

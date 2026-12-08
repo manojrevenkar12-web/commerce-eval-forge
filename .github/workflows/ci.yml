@@ -13,7 +13,7 @@ jobs:
           python-version: "3.12"
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: pip install -e ".[dev]"
-      - run: ruff check src tests
+      - run: ruff check src tests space
       - run: pytest -q
       - name: README and console data are generated from the reports
         run: |

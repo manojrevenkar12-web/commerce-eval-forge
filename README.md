@@ -177,6 +177,32 @@ The held-out quarters add candidate kinds never seen while the platform was buil
 | Wins blocked a quarter: a single-number leaderboard | 0.4 | 0.2 |
 | Rank correlation of discovery with online | 0.75 | 0.58 |
 
+## On the Hugging Face Hub
+
+`forge hub build` packages this study for the Hugging Face Hub with `datasets` and `huggingface_hub`, and
+`forge hub push --namespace <user>` uploads it with your own token (`hf auth login`):
+
+- **Dataset `commerce-answer-key`**: the marketplace with its answer key. Every next order to predict comes with the exact
+  probability of every restaurant in the user's city, and every release candidate with the offline numbers and the
+  true online change. Built to test evaluation methods, not models.
+
+| Config | dev rows | heldout rows |
+|---|---:|---:|
+| `restaurants` | 1,200 | 1,200 |
+| `users` | 8,000 | 8,000 |
+| `next_order_cases` | 39,763 | 39,940 |
+| `release_decisions` | 85 | 105 |
+
+- **Model `commerce-seqrec-next-order`**: the production transformer (`PyTorchModelHubMixin`, safetensors) of quarter
+  101, scored against the truth on 4,949 test cases: recall@10 0.460
+  (popularity 0.310, an oracle that knows the true probabilities 0.768),
+  KL from the true next-order distribution 1.07 nats (popularity 1.24).
+- **Space `offline-vs-truth`** (Gradio): pick an offline number and see how it ranks the candidates against the truth.
+
+![The Space](docs/screenshots/space.png)
+
+The cards are generated from `reports/hub.json`; `space/` holds the Space's code.
+
 ## What is real and what is simulated
 
 | Real | Simulated |
@@ -225,6 +251,8 @@ forge dev                     # every candidate through every design on the deve
 forge report                  # README.md and web/public/data/report.json
 forge check                   # claims, task specs and the held-out lock
 forge serve                   # POST per-case results to /v1/compare
+forge hub build               # dataset, model and Space for the Hugging Face Hub, in hub_build/
+forge hub push --namespace <user>   # upload them (after `hf auth login`)
 cd web && npm ci && npm run dev
 ```
 

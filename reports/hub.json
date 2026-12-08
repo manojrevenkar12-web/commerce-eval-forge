@@ -1,0 +1,100 @@
+{
+ "counts": {
+  "restaurants": {
+   "dev": 1200,
+   "heldout": 1200
+  },
+  "users": {
+   "dev": 8000,
+   "heldout": 8000
+  },
+  "next_order_cases": {
+   "dev": 39763,
+   "heldout": 39940
+  },
+  "release_decisions": {
+   "dev": 85,
+   "heldout": 105
+  }
+ },
+ "model": {
+  "quarter": 101,
+  "split": "heldout",
+  "model": {
+   "recall_at_k": 0.46009294807031725,
+   "oracle_recall_at_k": 0.7682360072741968,
+   "kl_to_truth": 1.0698729641062539,
+   "cases": 4949,
+   "k": 10
+  },
+  "popularity": {
+   "recall_at_k": 0.3101636694281673,
+   "oracle_recall_at_k": 0.7682360072741968,
+   "kl_to_truth": 1.2410770014607142,
+   "cases": 4949,
+   "k": 10
+  }
+ },
+ "agreement": {
+  "dev": {
+   "candidates": 85,
+   "quarters": 5,
+   "recall_all_orders_diff": {
+    "spearman": 0.7026162962568078,
+    "spearman_clean": 0.8957303450007115,
+    "sign_agreement": 0.9058823529411765
+   },
+   "discovery_diff": {
+    "spearman": 0.7529636059248164,
+    "spearman_clean": 0.9575206708497039,
+    "sign_agreement": 0.9411764705882353
+   },
+   "discovery_irt_diff": {
+    "spearman": 0.31584093084984993,
+    "spearman_clean": 0.3905119333841553,
+    "sign_agreement": 0.7058823529411765
+   },
+   "observed_ab_diff": {
+    "spearman": 0.587668527769569,
+    "spearman_clean": 0.6012079634331238,
+    "sign_agreement": 0.7294117647058823
+   },
+   "clean_candidates": 80,
+   "platform_right": 0.9647058823529412,
+   "leaderboard_right": 0.6941176470588235
+  },
+  "heldout": {
+   "candidates": 105,
+   "quarters": 5,
+   "recall_all_orders_diff": {
+    "spearman": 0.5024784561251607,
+    "spearman_clean": 0.8467454813476755,
+    "sign_agreement": 0.9047619047619048
+   },
+   "discovery_diff": {
+    "spearman": 0.5792633921170409,
+    "spearman_clean": 0.9462083265955012,
+    "sign_agreement": 0.8952380952380953
+   },
+   "discovery_irt_diff": {
+    "spearman": 0.11456866939843868,
+    "spearman_clean": 0.2582391037983546,
+    "sign_agreement": 0.6190476190476191
+   },
+   "observed_ab_diff": {
+    "spearman": 0.6084436057226079,
+    "spearman_clean": 0.5217645493882442,
+    "sign_agreement": 0.8571428571428571
+   },
+   "clean_candidates": 95,
+   "platform_right": 0.9904761904761905,
+   "leaderboard_right": 0.7238095238095238
+  }
+ },
+ "k": 10,
+ "names": {
+  "dataset": "commerce-answer-key",
+  "model": "commerce-seqrec-next-order",
+  "space": "offline-vs-truth"
+ }
+}

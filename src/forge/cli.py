@@ -1,4 +1,4 @@
-"""forge dev | heldout --confirm | report | check | serve"""
+"""forge dev | heldout --confirm | report | check | serve | hub build | hub push --namespace <user>"""
 from __future__ import annotations
 
 import argparse
@@ -23,6 +23,12 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("check", help="check the claims, the task specs and the held-out lock")
     s = sub.add_parser("serve", help="run the HTTP service (uvicorn)")
     s.add_argument("--port", type=int, default=8080)
+    hb = sub.add_parser("hub", help="build or upload the Hugging Face dataset, model and Space")
+    hsub = hb.add_subparsers(dest="hub_cmd", required=True)
+    hsub.add_parser("build", help="write hub_build/{dataset,model,space} and reports/hub.json")
+    hp = hsub.add_parser("push", help="upload hub_build/ with the token from `hf auth login`")
+    hp.add_argument("--namespace", required=True, help="your Hugging Face username or organisation")
+    hp.add_argument("--private", action="store_true")
     args = ap.parse_args(argv)
     if args.cmd == "dev":
         from .lab.study import run_split
@@ -44,6 +50,13 @@ def main(argv: list[str] | None = None) -> int:
     elif args.cmd == "check":
         from .lab.report import check
         return check()
+    elif args.cmd == "hub":
+        from .hub import publish
+        if args.hub_cmd == "build":
+            s = publish.build_all()
+            print(json.dumps({"counts": s["counts"], "model": s["model"]}, indent=1), file=sys.stderr)
+        else:
+            publish.push(args.namespace, private=args.private)
     elif args.cmd == "serve":
         import uvicorn
 
