@@ -27,7 +27,7 @@ def main(argv: list[str] | None = None) -> int:
     hsub = hb.add_subparsers(dest="hub_cmd", required=True)
     hsub.add_parser("build", help="write hub_build/{dataset,model,space} and reports/hub.json")
     hp = hsub.add_parser("push", help="upload hub_build/ with the token from `hf auth login`")
-    hp.add_argument("--namespace", required=True, help="your Hugging Face username or organisation")
+    hp.add_argument("--namespace", default="Manoj241991", help="your Hugging Face username or organisation")
     hp.add_argument("--private", action="store_true")
     args = ap.parse_args(argv)
     if args.cmd == "dev":

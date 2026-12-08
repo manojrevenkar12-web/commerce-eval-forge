@@ -26,6 +26,7 @@ SPACE_SRC = ROOT / "space"
 NAMES = {"dataset": "commerce-answer-key", "model": "commerce-seqrec-next-order", "space": "offline-vs-truth"}
 GITHUB = "https://github.com/manojrevenkar12-web/commerce-eval-forge"
 NAMESPACE_TOKEN = "{namespace}"
+HUB_NAMESPACE = "Manoj241991"  # the publisher's Hugging Face account, used for links in README.md
 
 
 def spearman(x, y) -> float:

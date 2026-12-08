@@ -174,7 +174,12 @@ def hub_section(h: dict | None) -> str:
     c, md, pop, n = h["counts"], h["model"]["model"], h["model"]["popularity"], h["names"]
     rows = "\n".join(f"| `{cfg}` | {v.get('dev', 0):,} | {v.get('heldout', 0):,} |" for cfg, v in c.items())
     k = md["k"]
-    return f"""`forge hub build` packages this study for the Hugging Face Hub with `datasets` and `huggingface_hub`, and
+    ns = "Manoj241991"
+    links = (f"[dataset](https://huggingface.co/datasets/{ns}/{n['dataset']}) · "
+             f"[model](https://huggingface.co/{ns}/{n['model']}) · [Space](https://huggingface.co/spaces/{ns}/{n['space']})")
+    return f"""{links}
+
+`forge hub build` packages this study for the Hugging Face Hub with `datasets` and `huggingface_hub`, and
 `forge hub push --namespace <user>` uploads it with your own token (`hf auth login`):
 
 - **Dataset `{n['dataset']}`**: the marketplace with its answer key. Every next order to predict comes with the exact

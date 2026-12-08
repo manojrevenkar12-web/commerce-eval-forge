@@ -179,6 +179,8 @@ The held-out quarters add candidate kinds never seen while the platform was buil
 
 ## On the Hugging Face Hub
 
+[dataset](https://huggingface.co/datasets/Manoj241991/commerce-answer-key) · [model](https://huggingface.co/Manoj241991/commerce-seqrec-next-order) · [Space](https://huggingface.co/spaces/Manoj241991/offline-vs-truth)
+
 `forge hub build` packages this study for the Hugging Face Hub with `datasets` and `huggingface_hub`, and
 `forge hub push --namespace <user>` uploads it with your own token (`hf auth login`):
 
